@@ -2,8 +2,8 @@
 
 ## 默认任务是安全地跑通模拟版
 
-1. 先读 README.md、docs/hardware.md 和 versions.json。报告系统、CPU、Python、Node、uv 版本。当前验证基线为 macOS、Python 3.12、Node.js 22.17。其他平台先报告差异，不擅自改系统设置或放宽依赖。macOS 的 Terminal 和 fcntl 是当前实现的一部分。
-2. 在仓库根目录工作，先检查 git status、现有 .venv、runtime 和端口。不要重置已有工作区、覆盖虚拟环境、改桌面启动项或结束占用端口的进程。已有安装先核对版本和路径。新安装按 README 顺序执行，基础版不需要额外模型或遥操仓库。
+1. 先读 README.md、docs/installation.md、docs/hardware.md 和 versions.json。报告系统、CPU、Python、Node、uv 版本。当前验证基线为 macOS、Python 3.12、Node.js 22.17。其他平台先报告差异，不擅自改系统设置或放宽依赖。macOS 的 Terminal 和 fcntl 是当前实现的一部分。
+2. 在仓库根目录工作，先检查 git status、现有 .venv、runtime 和端口。不要重置已有工作区、覆盖虚拟环境、改桌面启动项或结束占用端口的进程。已有安装先核对版本和路径。新安装按 docs/installation.md 顺序执行，基础版不需要额外模型或遥操仓库。
 3. 只运行 tests/ 下的模拟测试。先 npm ci，再构建前端，最后以 --mock 启动。只监听 127.0.0.1。不要使用 vendor 中的原生 CLI 代替本仓库入口。缺包先检查 Python 和虚拟环境，前端空白先检查 vendor/ui/orca_ui/webui/index.html 是否已构建。
 4. 验证 /api/console/health 的 mock 为 true，页面显示“模拟模式”，有七项导航，摄像头页没有启动实物按钮。绝不把模拟成功表述成实机通过。给用户访问地址和退出方式。若为临时测试，停止自己创建的服务。
 5. 如果用户只要买零件，直接看 bom/ORCAhand-V2-CN.xlsx，区分实付、随附、备选与实际用量。无需安装任何软件。
