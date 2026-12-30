@@ -1,74 +1,48 @@
-# 我复刻了一只 ORCA Hand
+# ORCA Hand 复刻记录
 
-视频发到 B 站以后，好多朋友问我要物料清单，还有视频里最后那个启动页面。都放这儿了。
+[下载物料清单和工时表（Excel）](https://github.com/jiemcloold/ORCAhand-DIY-CN/releases/download/v0.1.0/ORCAhand-V2-CN.xlsx)　·　[安装中文操作台](#怎么安装)　·　[看 B 站视频](https://www.bilibili.com/video/BV1aKkWzyE6o/)
 
-**[下载物料清单和工时表（Excel）](https://github.com/jiemcloold/ORCAhand-DIY-CN/releases/download/v0.1.0/ORCAhand-V2-CN.xlsx)**　·　[看完整视频](https://www.bilibili.com/video/BV1aKkWzyE6o/)　·　[中文操作台](#中文操作台)　·　[怎么安装](#怎么安装)
+我复刻的是 **ORCA Hand V2.1 飞特版右手**。从找配件到调试好，前后用了 **69 个小时**，总共花了 **3,647.30 元**。
 
-[![零基础，做一只灵巧手到底有多难？我复刻了一只 ORCA Hand，成本、耗时和踩坑全分享](docs/images/video.jpg)](https://www.bilibili.com/video/BV1aKkWzyE6o/)
+视频发出来以后，很多朋友问我配件都是在哪儿买的，还有最后演示的那个中文页面能不能分享。下面是我当时用的采购表和自己整合的中文操作台。
 
-一直想弄一只灵巧手回来研究，但市场上动辄十万起的价格根本买不起。于是就想着自己做。但我完全没有硬件基础，问了所有认识的朋友也没人懂，一开始真没觉得自己能做出来。
-
-后来找到了 [ORCA Hand](https://github.com/orcahand)。它开源得有多完整呢？从 3D 打印的文件、组装视频到控制软件，连买什么样的 USB 线都给了链接。
-
-偏偏就是[这根线](docs/build-notes.md)，我还买错了。
+[![在 B 站观看《零基础，做一只灵巧手到底有多难？我复刻了一只 ORCA Hand，成本、耗时和踩坑全分享》](docs/images/video.jpg)](https://www.bilibili.com/video/BV1aKkWzyE6o/)
 
 ## 物料清单
 
-官方给的购买链接好多是国外的。碰到不知道国内叫什么的配件，可以把整个商品页面复制给大模型，问它：“这玩意在中国我应该怎么找？我怎么找相同型号的东西？”
+官方的清单已经很详细了，不过很多链接指向国外的网站。照着上面的规格在国内找，有的东西换个叫法就能搜到，有的得跟卖家反复确认尺寸。前期调研和买配件加起来就用了 21 个半小时。
 
-买其实不怎么费劲，跟卖家沟通清楚，下单就完事了。费时间的是搞明白到底该买哪个。前前后后，光调研和买配件我就花了 **21.5 个小时**。
+[下载我当时用的 Excel](https://github.com/jiemcloold/ORCAhand-DIY-CN/releases/download/v0.1.0/ORCAhand-V2-CN.xlsx)。第一张表是采购清单，**购买链接在 G 列**。第二张表记了每天做了什么、花了多长时间。
 
-[这张表](bom/ORCAhand-V2-CN.xlsx)就是我当时边买边记的。我做的是 **V2.1 飞特版右手**，买了什么、花了多少钱、用在哪儿，都记在第一个工作表里。购买链接在最右边的 G 列。
+有几样东西我买错了，表里保留的是当时的记录。比如第 48 行那两个 5V 风扇，我后来还得单独弄个电池盒给它们供电。还有些东西列了出来，实际上没花钱，像最后四行的线，买舵机的时候就配齐了。
 
-有几样东西买之前可以先看看[我踩过的坑](docs/build-notes.md)。比如表里那个写着 3×5 的磁铁，我买回来才知道，直径和厚度搞反了。还有最后那一堆线，我研究了半天，结果买舵机的时候全送了。
-
-## 到底花了多少钱，做了多久？
-
-| 项目 | 实际花费 |
-| --- | ---: |
-| 16 个手指舵机，飞特 HL-2915-Plastic | 2,448 元 |
-| 1 个手腕舵机，飞特 HL-3930-Plastic | 359 元 |
-| 3D 打印结构件和硅胶模具 | 290 元 |
-| 硅胶 | 116 元 |
-| 转接板、电源、风扇、轴承、螺丝和其他零碎东西 | 434.30 元 |
-| **合计** | **3,647.30 元** |
-
-家里本来就有的工具没算钱。
-
-时间我也记了，在 Excel 第二个工作表里。断断续续加起来，一共 **69 个小时**。如果东西都买齐了，皮肤也做好了，单算穿线和组装，我花了 **24.5 个小时**。
-
-| 找资料、买配件 | 做皮肤 | 穿线 | 组装 | 调软件、张紧和校准 |
-| ---: | ---: | ---: | ---: | ---: |
-| 21.5 小时 | 15 小时 | 6 小时 | 18.5 小时 | 8 小时 |
-
-穿线其实没我想的那么复杂。倒是做皮肤，失败了三次。每次都是头一天灌进去，第二天拆开，发现又漏了，再洗模具。最后一次为什么很快？因为成功了，不用再洗了。
+准备下单的话，可以先看一下[哪些配件我买错了，哪些不用单买](docs/build-notes.md)。要送去打印的文件在[官方硬件仓库](https://github.com/orcahand/orcahand_hardware)，记得选对应的舵机版本和左右手。
 
 ## 中文操作台
 
-![中文操作台里的右手三维模型和关节控制，截图使用模拟模式](docs/images/console.png)
+![中文操作台截图，模拟模式下的右手模型和关节控制面板](docs/images/console.png)
 
-像松绳检测、引导张紧、张力扫描、磨合，这些全是官方开源的。只不过它们藏在各个不同的目录里，我就把常用的几个放到了一起，顺便把界面翻成了中文。
+组装好以后，光是张紧、校准这两步就要反复做。用的都是官方写好的程序，分散在几个不同的目录里。为了省得每次都去找，我把常用的程序放到了同一个页面里，也把界面翻成了中文。
 
-比如想看看哪根绳子松了，就点左边的「装配维护」。想让它握个拳、比个剪刀手，就去「动作库」里找。摄像头遥操也是从这里启动的，用的是官方的程序。
+比如查哪根绳子松了、重新张紧，都在「装配维护」里。摄像头遥操也可以从操作台启动，调用的是官方的独立程序。其他功能对应哪个脚本，可以查[这张对照表](docs/official-scripts.md)。
 
-如果你之前一直在用官方脚本，我整理了一张[对照表](docs/official-scripts.md)，可以查到各个功能放在哪儿了。
+### 怎么安装
 
-## 怎么安装
+[自己按步骤安装](docs/installation.md)　·　[给 AI 助手的部署说明](AGENTS.md)
 
-还没做手也能先把页面跑起来。用大模型帮忙装的话，直接把这段发给它就行。
+<details>
+<summary>用 AI 帮忙安装？点这里复制这段话</summary>
 
-> 帮我在电脑上装一下 https://github.com/jiemcloold/ORCAhand-DIY-CN 。先看 AGENTS.md 和 README.md，检查一下我的环境，按 docs/installation.md 启动模拟模式。保留我原来的配置，别连机械手，也别开摄像头。跑起来以后告诉我在哪儿打开、怎么退出。
+> 帮我安装 https://github.com/jiemcloold/ORCAhand-DIY-CN 。先读 AGENTS.md 和 docs/installation.md，检查电脑环境，然后启动模拟模式。不要覆盖已有配置，不要连接机械手或打开摄像头。装好后告诉我怎么打开和退出。
 
-自己装的话看[安装步骤](docs/installation.md)。
+</details>
 
-**第一次先拔掉机械手的 USB 和电源。** 视频里那只手是我自己调好的。[公开的 v0.1.0](https://github.com/jiemcloold/ORCAhand-DIY-CN/releases/tag/v0.1.0) 目前只在 macOS 上测过模拟模式，实机运动、校准和摄像头遥操还没完整测过。
+**第一次先断开机械手的 USB 和电源，用模拟模式看看界面。** 模拟模式不会启动摄像头遥操。
 
-每只手的绳子松紧都不一样，我的校准文件没放上来，模拟数据也不能拿去控制实物。准备接自己的手之前，请先看[实机配置说明](docs/hardware.md)。
+视频里用的是我自己调好的那只手。仓库里的 [v0.1.0](https://github.com/jiemcloold/ORCAhand-DIY-CN/releases/tag/v0.1.0) 目前只在 macOS 上验证了模拟模式，实机运动、校准和摄像头遥操还没完整测过。我的校准文件没放上来，每只手都要单独校准。准备接实物时，请先读[实机配置说明](docs/hardware.md)。
 
 ---
 
-感谢 [ORCA Hand 团队](https://github.com/orcahand) 把资料开源得这么完整，让我有机会把这件事做成。
+感谢 [ORCA Hand 团队](https://github.com/orcahand) 把硬件设计、控制软件和装配过程都公开了。我之前没做过硬件，能把这只手做出来，很大程度上是因为他们的资料足够详细。
 
-这是我个人的复刻记录。[硬件设计和打印文件](https://github.com/orcahand/orcahand_hardware)、控制算法和原版界面都来自官方。如果你也做了一只，欢迎在 [Issues](https://github.com/jiemcloold/ORCAhand-DIY-CN/issues) 里发张照片给我看看。
-
-[代码许可 MIT](LICENSE) · [原创文档与采购表 CC BY 4.0](LICENSE-DOCS.md) · [上游项目与第三方许可](THIRD_PARTY_NOTICES.md)
+[问题反馈](https://github.com/jiemcloold/ORCAhand-DIY-CN/issues) · [代码许可](LICENSE) · [文档和采购表许可](LICENSE-DOCS.md) · [第三方项目与许可](THIRD_PARTY_NOTICES.md)
