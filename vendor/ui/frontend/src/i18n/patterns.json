@@ -1,0 +1,2222 @@
+[
+  [
+    "Disconnect the hand in ORCA UI and close other programs using its serial port. With the HIVE board OFF and the motors disconnected, attach the lead to the board’s {0}. Connect the 12 V supply and a USB-C data cable to the computer, then switch the board ON. The board must already have its firmware installed.",
+    "在 ORCA 操作界面断开机械手，并关闭其他占用串口的程序。HIVE 控制板断电、舵机断开时，将线缆接到控制板的 {0}。接入 12 V 电源，并用 USB-C 数据线连接电脑，然后开启控制板。控制板应已刷好固件。"
+  ],
+  [
+    "Open a terminal in your orca_core checkout with uv installed and run the command below for this Base {0} hand and {1} motors. Select the HIVE board’s serial port if prompted. The script assigns IDs and the communication baud rate; the guide’s selectors do not change a connected hand.",
+    "在已安装 uv 的 orca_core 目录中打开终端，执行下方适用于 Base {0} 手、{1} 舵机的命令。如有提示，请选择 HIVE 控制板的串口。脚本会设置编号和通信速率；本指南中的选项不会修改已连接的机械手。"
+  ],
+  [
+    "After all sixteen finger motors have been configured, link motor 2 to the wrist motor using {0}. Wait for the wrist to be configured as ID 1 and for “All motors configured”. Switch board power OFF, then continue to the cable-cover fitting step.",
+    "16 个手指舵机全部配置后，使用 {0} 将 2 号舵机连接到手腕舵机。等待手腕配置为 1 号并显示“所有舵机配置完成”，关闭控制板电源，再安装线缆盖。"
+  ],
+  [
+    "Build the four columns in order: 17–14, 13–10, 9–6 and 5–2. Link 14 → 13 at the palm-side bottoms, 10 → 9 across the top to the back, and 6 → 5 at the back-side bottoms. {0} Keep every cable clear of the motor seats.",
+    "按 17–14、13–10、9–6、5–2 的顺序组装四列。14 → 13 在掌侧底部连接，10 → 9 从顶部跨到背侧，6 → 5 在背侧底部连接。{0} 所有线缆都要避开舵机安装位。"
+  ],
+  [
+    "Motors {0} answer but the chain before them is incomplete. If a motor before them is loose, stop and fix it. If they are leftovers from another hand, reset them to factory defaults and continue.",
+    "舵机 {0} 有响应，但前面的串联链不完整。若前面的舵机连接松动，请停止并修好；若它们来自另一只手，请恢复出厂设置后继续。"
+  ],
+  [
+    "Torque is off. Move these {0} joints together onto their {1} end stops, like the highlighted joints on the model, and hold them there. Then press Enter once to record every motor position.",
+    "电机已关闭并卸力。参照模型高亮位置，用手把这 {0} 个关节一起移到{1}端点并保持，再按一次回车记录所有舵机位置。"
+  ],
+  [
+    "{0} required in {1} by the Touch instructions; {2} already represented in this CAD. Board screws are self-tapping. The initial kit list and CAD differ; see Touch kit review notes.",
+    "Touch 装配说明要求 {1} 使用 {0} 个；此 CAD 已包含 {2} 个。控制板螺丝为自攻螺丝。最初套件清单与 CAD 不一致，请查看 Touch 套件核对说明。"
+  ],
+  [
+    "Latched hardware error 0x{0} — the motor refuses to energize until rebooted (power-cycle or reconnect). electrical_shock/input_voltage point at the motor's power wiring.",
+    "硬件故障已锁定（0x{0}），重启前舵机拒绝出力。可重新通断电或重新连接。electrical_shock（电气冲击）／input_voltage（输入电压）故障提示应检查舵机供电接线。"
+  ],
+  [
+    "Torque is off. Move the joint by hand onto its {0} end stop, like the highlighted joint on the model, and hold it there. Then press Enter to record the motor position.",
+    "电机已关闭并卸力。参照模型高亮位置，用手把该关节移到{0}端点并保持，再按回车记录舵机位置。"
+  ],
+  [
+    "Fit the two M3 nuts in the fan-mounting pockets shown. Route {0} through the upper cable slot. Fit both fans and pass their leads through the lower slot.{1}",
+    "将两个 M3 螺母装入图示风扇安装槽。把 {0} 穿过上方线槽，安装两个风扇，并把风扇线穿过下方线槽。{1}"
+  ],
+  [
+    "Slack test first, then simple tensioning: the motors hold, you ratchet every top spool until it clicks. A {0} hand has no guided tensioning.",
+    "先检测松绳，再普通张紧：舵机保持位置，你逐个拧顶部棘轮，直到发出咔哒声。{0} 机械手不支持引导张紧。"
+  ],
+  [
+    "{0}: the bottom tendon is anchored with its tail tucked in, it winds on the spool, and the opposite tendon is kept free for the top spool.",
+    "{0}：下方绳索已固定、线尾已塞好，并绕在绕线轮上；对侧绳索保持自由，留给顶部绕线轮。"
+  ],
+  [
+    "Run the flash command below for this {0} {1} hand. Review the identity it prints; set the correct serial in oh_board/hand.yaml if needed.",
+    "执行下方适用于 {0} {1} 手的刷写命令。核对命令输出的设备身份；如有需要，在 oh_board/hand.yaml 中设置正确序列号。"
+  ],
+  [
+    "{0} thumb. Keep the six existing tendons in this order. The two TP anchor ends are additional; the completed thumb has eight ends.",
+    "{0} 拇指。现有六根绳索按此顺序排列；拇指根部（TP）的两根固定端另计，完成后拇指共有八个线端。"
+  ],
+  [
+    "{0}: turned {1}° past its {2}° limit without meeting a stop — the belt is poorly set (slipping); driving again at {3}% output (attempt {4})",
+    "{0}：超过 {2}° 限位又转了 {1}°，仍未遇到止点；皮带可能调整不当、正在打滑。以 {3}% 输出再次驱动（第 {4} 次尝试）"
+  ],
+  [
+    "{0}: no hardstop within {1}° — given up, limit not recorded. The belt or tendon is slack or broken: tension it and calibrate again",
+    "{0}：在 {1}° 内未遇到限位，已放弃且未记录限位。皮带或绳索可能松弛或断开，请张紧后重新校准"
+  ],
+  [
+    "{0} hand, dorsum at the top and palm at the bottom. Repeat this six-channel order for index, middle, ring and pinky.",
+    "{0} 手，上方为手背、下方为手掌。食指、中指、无名指和小指均重复此六通道顺序。"
+  ],
+  [
+    "encoder DEAD on {0}: {1}. Check its wiring at the connector board; the joint stays open-loop until the encoder reads.",
+    "{0} 关节传感器无有效数据：{1}。请检查转接板上的接线；读数恢复前该关节只按舵机位置控制。"
+  ],
+  [
+    "Keep board power off. Connect the two fan cables to the side connectors and the motor cable to the {0} output.",
+    "保持控制板断电。将两个风扇插头接到侧边接口，舵机线接到 {0} 输出口。"
+  ],
+  [
+    "the transport on this port cannot carry {0} baud, so every motor moved there would be unreachable. It carries {1}",
+    "此串口不支持 {0} 波特，切换后所有舵机会失联。支持速率：{1}"
+  ],
+  [
+    "the bus does not switch to {0} bps (the chain's own motors {1} answered there); that rate is skipped from now on",
+    "总线未能切到 {0} 波特（链上舵机 {1} 曾在该速率响应），之后跳过此速率"
+  ],
+  [
+    "applied default motion profile to {0} motors: {1} rad/s, {2} rad/s^2 (velocity is half each motor's own ceiling)",
+    "已为 {0} 个舵机应用默认运动参数：{1} rad/s、{2} rad/s²（速度为各舵机自身上限的一半）"
+  ],
+  [
+    "a second factory-default motor is answering at {0} bps — only one may be connected while ID {1} is programmed",
+    "发现第二个出厂设置的舵机在 {0} 波特响应；配置 {1} 号时只能连接一个未配置舵机"
+  ],
+  [
+    "Column complete. Link motor {0} to motor {1} at the bottom using {2}. Keep the cable clear of the motor seats.",
+    "本列已完成。使用 {2} 在底部将舵机 {0} 连接到舵机 {1}。线缆不要挡住舵机安装位。"
+  ],
+  [
+    "found a motor at the default ID already at the target baud (an interrupted run) — finishing it as ID {0}",
+    "发现舵机仍使用默认编号，但速率已是目标值，可能上次中途退出；继续将它配置为 {0} 号"
+  ],
+  [
+    "{0}: both spools are fitted and turning motor {1} gently by hand moves only this joint in both directions.",
+    "{0}：两个绕线轮均已安装；用手轻转舵机 {1} 时，只有该关节向两个方向运动。"
+  ],
+  [
+    "The slack test lists {0}: turn those spools by that much first, stopping early if a tendon feels firm.",
+    "松绳检测建议 {0}：先将相应绕线轮收紧这些齿数；若绳索提前绷紧，请提前停下。"
+  ],
+  [
+    "Both anchors have one Ashley stopper and {0} over it; the knots are seated and the tails tucked in.",
+    "两个固定端都先打一个阿什利止索结，再在上方打 {0}；绳结应就位，线尾应塞好。"
+  ],
+  [
+    "no encoder anchor for {0} — recalibrate {1} to capture the anchor; until then the joint runs open-loop",
+    "{0} 缺少关节传感器校准基准，请重新校准 {1} 来记录；在此之前只按舵机位置控制"
+  ],
+  [
+    "Passed: On to tensioning holds the motors for simple tensioning, with the clicks shown listed. {0}",
+    "已通过：点击“继续张紧”后，电机保持位置供普通张紧，同时列出建议齿数。{0}"
+  ],
+  [
+    "id {0} is already on this bus; two motors on one id means one silently takes the other's commands",
+    "总线上已有编号 {0}；两个舵机共用编号会导致其中一个误执行另一个的指令"
+  ],
+  [
+    "{0} rad is outside the range found for this motor ({1} to {2} rad) — clear the range to command past it",
+    "{0} rad 超出已测得的舵机范围（{1} 至 {2} rad）；如确需越过此范围，先清除该范围设置"
+  ],
+  [
+    "the fingertip sent no confirmation; the check after the power cycle shows whether module {0} took",
+    "指尖未返回确认；重新通断电后会核对模块编号 {0} 是否生效"
+  ],
+  [
+    "Pinned to {0}. This console only ever opens that board's ports; \"auto\" hands the choice back.",
+    "已固定使用 {0}，操作台只会打开该板的串口。选择“自动”可恢复自动选择。"
+  ],
+  [
+    "ID {0} ({1} @ {2} bps) is not part of this chain — reset to factory defaults, programming it next",
+    "{0} 号（{1}，{2} 波特）不属于当前串联链，先恢复出厂设置，再配置它"
+  ],
+  [
+    "no current ceiling written to motors {0} — not declared as having a current register",
+    "未向舵机 {0} 写入电流上限，因为驱动未声明它们具有电流寄存器"
+  ],
+  [
+    "reverting motors to factory defaults (ID {0}, {1} bps) — connect motors, stop when done",
+    "正在恢复舵机出厂设置（编号 {0}，{1} 波特）；请连接舵机，完成后停止"
+  ],
+  [
+    "{0} Wait for “Configured motor → ID={1}”, then label it {2} before adding the next motor.",
+    "{0} 等待出现“已配置舵机 → ID={1}”，标记编号 {2} 后再添加下一个舵机。"
+  ],
+  [
+    "refusing a {0} rad move — direct moves are capped at {1} rad from the current position",
+    "拒绝移动 {0} rad：直接移动相对于当前位置最多允许 {1} rad"
+  ],
+  [
+    "{0} disappeared — check the USB cable and board power; waiting for it to come back",
+    "{0} 已消失，请检查 USB 线和控制板电源，正在等待恢复"
+  ],
+  [
+    "moved on before every motor settled at {0} waypoint(s) — the {1} ms cap, not a fault",
+    "在 {0} 个路径点，舵机未全部到位就继续了，这是 {1} 毫秒等待上限生效，并非故障"
+  ],
+  [
+    "chain is now {0}: {1} dropped off — reconnect, or plug a fresh motor into that slot{2}",
+    "当前串联链为 {0}：{1} 已掉线，请重新连接，或在该位置接入新舵机{2}"
+  ],
+  [
+    "Joints with more slack than their tolerance ({0}) are listed in red and orange.",
+    "松绳量超过容许范围（{0}）的关节显示为红色或橙色。"
+  ],
+  [
+    "joints not under the feedback loop (gains do not apply): {0}; tunable joints: {1}",
+    "以下关节未启用反馈控制，控制系数不适用：{0}；可调整的关节：{1}"
+  ],
+  [
+    "after the power cycle the fingertips answer as {0}, so module {1} did not become {2}",
+    "重新通断电后，指尖响应编号为 {0}，因此模块 {1} 未改成 {2}"
+  ],
+  [
+    "{0} · pass when the sweep falls short of the expected travel by at most this",
+    "{0} · 扫描行程比预计行程少于此数值时判定通过"
+  ],
+  [
+    "configured motor(s) {0} stopped answering — check their connectors and power",
+    "已配置舵机 {0} 不再响应，请检查插头和电源"
+  ],
+  [
+    "interp_steps must be {0}..{1} ({2} = move directly from each waypoint to the next)",
+    "每段指令数须为 {0}..{1}（{2} 表示直接前往下一个路径点）"
+  ],
+  [
+    "could not restore the {0} mA ceiling - check max current before the next run",
+    "无法恢复 {0} mA 上限，下次运行前请检查电流上限"
+  ],
+  [
+    "Passed: On to tensioning opens the ratchet step with the clicks shown. {0}",
+    "已通过：点击“继续张紧”进入棘轮张紧步骤，并显示建议齿数。{0}"
+  ],
+  [
+    "ignored a reboot of motor {0}: only a faulted motor, while the motors hold",
+    "忽略对 {0} 号舵机的重启请求：只能在保持位置时重启故障舵机"
+  ],
+  [
+    "travel snapshot saved as {0} — promote it to a baseline from the Setup tab",
+    "行程记录已保存为 {0}，可在装配维护页将它设为基准"
+  ],
+  [
+    "{0}: the spool turned more than half a turn before the tendons went taut.",
+    "{0}：绕线轮转了超过半圈后，绳索才绷紧。"
+  ],
+  [
+    "interp_steps must be {0}..{1} ({2} = move directly from each point to the next)",
+    "每段指令数必须为 {0}..{1}（{2} 表示从一个位置点直接前往下一个）"
+  ],
+  [
+    "model number {0} is not in the lookup table (reported {1}); accepting it as {2}",
+    "型号编号 {0} 不在查询表中（报告值 {1}），按 {2} 接受"
+  ],
+  [
+    "{0}: all six tendons move the correct joint freely, in both directions.",
+    "{0}：六根绳索均能沿两个方向顺畅带动对应关节。"
+  ],
+  [
+    "nothing new for {0} s — also sweeping the other baud rates from now on",
+    "{0} 秒内未发现新舵机，开始同时扫描其他通信速率"
+  ],
+  [
+    "motor {0} did not answer after its reboot — check its cable and power",
+    "{0} 号舵机重启后未响应，请检查线缆和电源"
+  ],
+  [
+    "motor {0} ({1}) has latched {2} and is not holding — reboot it to continue",
+    "{0} 号舵机（{1}）已锁定故障 {2}，不再保持位置；请重启它再继续"
+  ],
+  [
+    "encoder anchor not captured for {0}: {1} — it keeps its previous anchor",
+    "未能记录 {0} 的关节传感器基准：{1}，保留原基准"
+  ],
+  [
+    "Power the HIVE board with 12 V and connect to its {0} motor output.",
+    "给 HIVE 控制板接入 12 V 电源，并连接其 {0} 舵机输出口。"
+  ],
+  [
+    "motor {0} did not answer after the reboot — check it before driving",
+    "{0} 号舵机重启后未响应，驱动前请检查"
+  ],
+  [
+    "continuing after {0} earlier round(s); every joint is checked again",
+    "继续之前的 {0} 轮记录，本轮会重新检查所有关节"
+  ],
+  [
+    "reboot threshold exceeded ({0}) — reboot it or raise the threshold",
+    "已超过重启次数阈值（{0}），请重启或提高阈值"
+  ],
+  [
+    "fingertip acknowledged module {0}; it applies after a power cycle",
+    "指尖已确认模块编号 {0}，重新通断电后生效"
+  ],
+  [
+    "{0}. {1} Simplified sequence diagram, not a measured channel route.",
+    "{0}。{1} 此图是简化顺序示意，并非按实测通道绘制。"
+  ],
+  [
+    "Activating the current makes every finger motor slowly turn {0}°",
+    "开启电流后，每个手指舵机会缓慢转动 {0}°"
+  ],
+  [
+    "resumed saved progress: {0} joints scored over {1} earlier round(s)",
+    "已恢复进度：之前 {1} 轮中评估了 {0} 个关节"
+  ],
+  [
+    "{0} joint sensor reads clean again — measured tracking restored",
+    "{0} 关节传感器读数恢复正常，已恢复实测跟踪"
+  ],
+  [
+    "Running {0}, re-read from the hardware on every detection pass.",
+    "正在使用 {0}；每次检测都会重新从硬件读取。"
+  ],
+  [
+    "motor {0} re-latched immediately: {1} — the cause is still present",
+    "{0} 号舵机立即再次锁定：{1}——故障原因仍存在"
+  ],
+  [
+    "{0}. Turn the hand off. This is a supply or wiring fault: it is",
+    "{0}。请关闭机械手电源。这是供电或接线故障，"
+  ],
+  [
+    "{0}: never settled on a hardstop — given up, limit not recorded",
+    "{0}：始终未稳定停在限位上，已放弃且未记录限位"
+  ],
+  [
+    "Round {0}/{1} complete — run another tension + calibration round?",
+    "第 {0}/{1} 轮完成，是否再进行一轮张紧与校准？"
+  ],
+  [
+    "{0}; left and right change hue, up and down change saturation",
+    "{0}；左右键调整色相，上下键调整饱和度"
+  ],
+  [
+    "{0} fault(s) seen, including ones that did not stop the motor",
+    "发现 {0} 次故障，包含未导致舵机停止的故障"
+  ],
+  [
+    "still scanning for a factory-default {0} → ID {1} ({2} s); checked {3}{4}",
+    "仍在扫描出厂设置的 {0}，目标编号 {1}（已过 {2} 秒）；已检查 {3}{4}"
+  ],
+  [
+    "max_settle_ms must be {0}..{1} (omit it to wait for every motor)",
+    "最长到位等待须为 {0}..{1} 毫秒，留空则等待所有舵机到位"
+  ],
+  [
+    "Running {0}. Pinned — hardware detection will not change it.",
+    "正在使用 {0}，已固定选择，硬件检测不会更改它。"
+  ],
+  [
+    "(the tendons seat), then slowly turns the finger motors {0}°",
+    "（让绳索就位），然后让手指舵机缓慢转动 {0}°"
+  ],
+  [
+    "Promote this snapshot to {0} and score tensioning against it",
+    "将此记录设为基准 {0}，之后按它评估张紧情况"
+  ],
+  [
+    "{0} motor(s) reset — connect the next one, or stop when done",
+    "已重置 {0} 个舵机，请连接下一个；全部完成后停止"
+  ],
+  [
+    "connect a factory-fresh {0} to {1}, then turn the board back on",
+    "将出厂设置的 {0} 接到 {1}，然后重新开启控制板电源"
+  ],
+  [
+    "{0} failed transaction(s), {1} overload reboot(s) this session",
+    "本次会话通信失败 {0} 次、过载重启 {1} 次"
+  ],
+  [
+    "last round: {0} of {1} joints within tolerance · {2} round{3} so far",
+    "上一轮：{1} 个关节中 {0} 个在容许范围内 · 累计 {2} 轮"
+  ],
+  [
+    "holding at {0} waypoint(s) until the hand arrives (≤{1}s each)",
+    "在 {0} 个路径点等待机械手到位，每点最多 {1} 秒"
+  ],
+  [
+    "module {0} is taken; move that fingertip to the spare first",
+    "模块 {0} 已被占用，请先把该指尖改到备用编号"
+  ],
+  [
+    "only the {0} joint is driven, and both tendons run freely.",
+    "只有 {0} 关节被带动，两根绳索均能顺畅移动。"
+  ],
+  [
+    "Joints under the tensioning target ({0}) still have slack.",
+    "未达到张紧目标（{0}）的关节仍有松绳。"
+  ],
+  [
+    "verified: the fingertip that was module {0} is now module {1}",
+    "已核对：原模块 {0} 的指尖现在是模块 {1}"
+  ],
+  [
+    "range {0}..{1} rad is outside the motor's travel ({2} to {3} rad)",
+    "设定范围 {0}..{1} rad 超出舵机行程（{2} 至 {3} rad）"
+  ],
+  [
+    "step {0}/{1}: connect a factory-fresh {2} to {3} — it becomes ID {4}",
+    "第 {0}/{1} 步：将出厂设置的 {2} 接到 {3}，将配置为 {4} 号"
+  ],
+  [
+    "motor {0} re-latched {1} at once — the cause is still there",
+    "{0} 号舵机立即再次锁定 {1}，故障原因仍存在"
+  ],
+  [
+    "Expected travel per joint from baseline {0} ({1}, {2} joints)",
+    "每个关节的预计行程来自基准 {0}（{1}，{2} 个关节）"
+  ],
+  [
+    "motor {0} rebooted but its torque could not be restored",
+    "{0} 号舵机已重启，但无法恢复电机出力"
+  ],
+  [
+    "bus error while scanning (attempt {0}): {1} — trying again",
+    "扫描时总线出错（第 {0} 次尝试）：{1}，正在重试"
+  ],
+  [
+    "Both {0} tendons move this joint correctly and freely.",
+    "{0} 的两根绳索都能正确、顺畅地带动该关节。"
+  ],
+  [
+    "reading clean right now — tracking returns after ~{0}s",
+    "目前读数已恢复正常，约 {0} 秒后恢复跟踪"
+  ],
+  [
+    "translate {0} to raw motor positions (saved as {1}_motor)",
+    "将 {0} 转换为舵机原始位置（另存为 {1}_motor）"
+  ],
+  [
+    "motor did not take the {0} write (attempt {1}) — retrying",
+    "舵机未接受 {0} 写入（第 {1} 次尝试），正在重试"
+  ],
+  [
+    "encoder client unavailable — skipping anchor pass: {0}",
+    "关节传感器连接不可用，跳过基准记录：{0}"
+  ],
+  [
+    "{0} waypoint(s) captured — pose the hand, then capture",
+    "已记录 {0} 个路径点，请摆好下一个姿态再记录"
+  ],
+  [
+    "{0} recoveries — the system has stopped recovering it",
+    "已恢复 {0} 次，系统已停止自动恢复该舵机"
+  ],
+  [
+    "{0} tendon{1} a little low · under one click, leave them",
+    "{0} 根绳索略松，但不足一齿，保持不动"
+  ],
+  [
+    "\"{0}\" holds raw motor positions and this hand is not",
+    "“{0}”保存的是舵机原始位置，而当前机械手尚未"
+  ],
+  [
+    "Test {0} again: drop its pass and sweep it once more",
+    "重新测试 {0}：取消它的通过状态，再扫描一次"
+  ],
+  [
+    "playing {0}: {1} motor waypoints, {2} commands at {3} ms each{4}",
+    "正在播放 {0}：{1} 个舵机位置点，{2} 条指令，每条间隔 {3} 毫秒{4}"
+  ],
+  [
+    "{0}: follow the highlighted tendon into its channel",
+    "{0}：沿高亮绳索找到对应通道"
+  ],
+  [
+    "manual calibration started: {0} hardstops in {1} steps",
+    "开始手动校准：{0} 个限位，分 {1} 步"
+  ],
+  [
+    "slack test on {0} joints, one at a time, joint held",
+    "对 {0} 个关节逐一检测松绳，测试时需扶住关节"
+  ],
+  [
+    "requested {0} cycle(s) complete — stopping playback",
+    "已完成要求的 {0} 个循环，停止回放"
+  ],
+  [
+    "the fingertip is already module {0} — nothing to do",
+    "指尖已经是模块 {0}，无需更改"
+  ],
+  [
+    "Hold {0} still so the joint cannot move, then test",
+    "扶住 {0}，让关节不能动，然后开始测试"
+  ],
+  [
+    "Too much slack on {0} joint{1} — calibration blocked",
+    "{0} 个关节的绳索过松，暂不能校准"
+  ],
+  [
+    "{0} rad is outside this motor's travel ({1} to {2} rad)",
+    "{0} rad 超出此舵机行程（{1} 至 {2} rad）"
+  ],
+  [
+    "currents drawn while checking {0}, peak/mean mA: {1}",
+    "检查 {0} 时的实际电流，峰值/平均值（mA）：{1}"
+  ],
+  [
+    "{0} sensor with four color-coded screw locations",
+    "{0} 传感器，四处螺丝位置用不同颜色标出"
+  ],
+  [
+    "found a factory-default {0} → programming as ID {1}",
+    "找到出厂设置的 {0}，正在写入编号 {1}"
+  ],
+  [
+    "wrong model for ID {0} — swap it, still scanning",
+    "{0} 号舵机型号不符，请更换；扫描继续"
+  ],
+  [
+    "{0} joint sensor unhealthy ({1}) — measured stream",
+    "{0} 关节传感器异常（{1}）——实测数据流"
+  ],
+  [
+    "One Ashley stopper plus {0} single knots on top",
+    "一个阿什利止索结，上方再打 {0} 个单结"
+  ],
+  [
+    "Example screen · select {0} hand for this build",
+    "示例画面 · 此次装配请选择 {0} 手"
+  ],
+  [
+    "auto-engage failed: {0} — use ⚡ Engage manually",
+    "自动接管失败：{0}，请手动点击“控制实物”"
+  ],
+  [
+    "Now turn it to the other end. {0}° travelled {1}.",
+    "现在将它转到另一端。已{1}转动 {0}°。"
+  ],
+  [
+    "parse error on {0}: all fields must be numeric",
+    "{0} 解析失败：所有字段都必须是数字"
+  ],
+  [
+    "left latched after {0} load reboots: it kept",
+    "因负载故障重启 {0} 次后仍锁定，原因是持续"
+  ],
+  [
+    "unknown teleop source {0} (expected one of {1})",
+    "未知遥操作输入来源 {0}（可用：{1}）"
+  ],
+  [
+    "Change ALL {0} motors on this bus to {1} baud?",
+    "将本总线全部 {0} 个舵机的通信速率改为 {1} 波特？"
+  ],
+  [
+    "{0}% of the rated max operating temperature",
+    "占额定最高工作温度的 {0}%"
+  ],
+  [
+    "reset ID {0} → factory defaults [simulated]",
+    "重置编号 {0} → 出厂设置［模拟］"
+  ],
+  [
+    "could not reset ID {0} @ {1} bps: {2} — unplug it",
+    "无法重置 {0} 号、{1} 波特的舵机：{2}，请断开它"
+  ],
+  [
+    "{0}: tested again, its earlier pass dropped",
+    "{0}：已重新测试，原通过状态已取消"
+  ],
+  [
+    "sweeping {0} joints limit to limit and back",
+    "正在将 {0} 个关节从一端扫到另一端，再返回"
+  ],
+  [
+    "could not open the tactile sensor port: {0}",
+    "打开触觉传感器串口失败：{0}"
+  ],
+  [
+    "{0} tendon highlighted on the assembled PP",
+    "已组装近端指节（PP）上高亮的 {0} 绳索"
+  ],
+  [
+    "could not apply the {0} mA current ceiling",
+    "无法应用 {0} mA 电流上限"
+  ],
+  [
+    "finger motors turned {0}° counterclockwise",
+    "手指舵机已逆时针转动 {0}°"
+  ],
+  [
+    "; {0} behind the gap rejoin once it closes",
+    "；断点后面的 {0} 会在连接恢复后重新加入"
+  ],
+  [
+    "motor current capped at {0} mA for the run",
+    "本次运行电流上限为 {0} mA"
+  ],
+  [
+    "encoder anchor recorded: {0} (count {1} at {2}°)",
+    "已记录关节传感器基准：{0}（角度 {2}° 时读数 {1}）"
+  ],
+  [
+    "teleop child source {0} != session source {1}",
+    "遥操作子进程来源 {0} 与会话来源 {1} 不一致"
+  ],
+  [
+    "{0} is not following its command — off by",
+    "{0} 未跟上目标动作，偏差为"
+  ],
+  [
+    "probe again for {0} — the backend stopped",
+    "重新检测 {0}——后台已停止"
+  ],
+  [
+    "{0} points recorded — cycles between them",
+    "已记录 {0} 个位置，将在这些位置之间循环"
+  ],
+  [
+    "left latched after {0} thermal recoveries",
+    "过热恢复 {0} 次后仍锁定"
+  ],
+  [
+    "{0} is not a rate this family supports ({1})",
+    "此系列不支持通信速率 {0}，支持：{1}"
+  ],
+  [
+    "waiting for a factory-default {0} (→ ID {1})",
+    "等待出厂设置的 {0}（将配置为 {1} 号）"
+  ],
+  [
+    "bus error while resetting — retrying: {0}",
+    "重置时总线出错，正在重试：{0}"
+  ],
+  [
+    "configured motor(s) {0} stopped answering",
+    "已配置舵机 {0} 不再响应"
+  ],
+  [
+    "recorded for hand_type={0}, connected is {1}",
+    "轨迹录制手型为 {0}，当前连接手型为 {1}"
+  ],
+  [
+    "0 frames @ {0} Hz — stop & save when done",
+    "0 帧 · {0} Hz；完成后点击“结束并保存”"
+  ],
+  [
+    "release_control({0}) ignored — owner is {1}",
+    "忽略释放控制权请求（{0}），当前控制者为 {1}"
+  ],
+  [
+    "could not repoint the bench at motor {0}",
+    "无法将独立测试目标切换到舵机 {0}"
+  ],
+  [
+    "scanning for a factory-default {0} → ID {1}",
+    "正在扫描出厂设置的 {0}，将配置为 {1} 号"
+  ],
+  [
+    "repeats must be an integer from 1 to {0}",
+    "重复次数必须为 1 至 {0} 的整数"
+  ],
+  [
+    "{0}: not every motor arrived within {1}s ({2})",
+    "{0}：并非所有舵机都在 {1} 秒内到位（{2}）"
+  ],
+  [
+    "Could not set the hardware version: {0}",
+    "设置硬件版本失败：{0}"
+  ],
+  [
+    "control is owned by {0} — stop it first",
+    "{0} 正在占用控制权，请先停止"
+  ],
+  [
+    "default motion profile not applied: {0}",
+    "未能应用默认运动参数：{0}"
+  ],
+  [
+    "bench playback write failed (motor {0})",
+    "独立舵机回放写入失败（舵机 {0}）"
+  ],
+  [
+    "{0} — re-reading the chain from the bus",
+    "{0}，正在从总线重新读取串联链"
+  ],
+  [
+    "chain check missed {0} — scanning again",
+    "核对串联链时未找到 {0}，正在重新扫描"
+  ],
+  [
+    "teleop child {0} survived SIGKILL grace",
+    "遥操作子进程 {0} 在强制结束宽限期后仍未退出"
+  ],
+  [
+    "dropping unknown joints from child: {0}",
+    "已丢弃子进程发送的未知关节：{0}"
+  ],
+  [
+    "{0}° per click, rounded down, at most {1}",
+    "每齿 {0}°，向下取整，最多 {1} 齿"
+  ],
+  [
+    "{0}motors holding — tension the spools",
+    "{0}电机正在保持位置，请收紧绕线轮"
+  ],
+  [
+    "run-in: first pass at ×{0} ({1}s), then ×{2}",
+    "磨合：第一遍 {0} 倍速（{1} 秒），之后 {2} 倍速"
+  ],
+  [
+    "Hold {0} on the {1} end stop, then record",
+    "将 {0} 扶在{1}端点，然后记录"
+  ],
+  [
+    "child connected (source={0}) — preview",
+    "数据发送程序已连接（来源={0}），进入预览"
+  ],
+  [
+    "Expected two PP 2 × 6 pins, found {0}",
+    "应有两根 PP 2 × 6 销轴，实际找到 {0} 根"
+  ],
+  [
+    "Missing illustrated joint range: {0}/{1}",
+    "缺少关节范围图示：{0}/{1}"
+  ],
+  [
+    "{0} framing resyncs, {1} checksum errors",
+    "帧同步恢复 {0} 次，校验错误 {1} 次"
+  ],
+  [
+    "(tolerance {0}°) · ends reached +{1} / −{2}",
+    "（容许偏差 {0}°）· 到达端点次数：正向 {1} / 反向 {2}"
+  ],
+  [
+    "motor {0} answers again — carrying on",
+    "{0} 号舵机已恢复响应，继续"
+  ],
+  [
+    "{0} disappeared while waiting for ID {1}",
+    "等待 {1} 号舵机时，{0} 已消失"
+  ],
+  [
+    "current limits ({0}), asked→held mA:{1} {2}",
+    "电流上限（{0}），请求值→保持值（mA）：{1} {2}"
+  ],
+  [
+    "{0}: {1} mA over the travel{2}, dead band {3}°{4}",
+    "{0}：行程中电流 {1} mA{2}，空行程 {3}°{4}"
+  ],
+  [
+    "Renumber module {0} ({1}) to module {2} ({3})?",
+    "将模块 {0}（{1}）改为模块 {2}（{3}）？"
+  ],
+  [
+    "It is a {0}, which the {1} doesn't take.",
+    "这是 {0}，不适用于 {1}。"
+  ],
+  [
+    "session {0} starting (source={1}, mode={2})",
+    "会话 {0} 正在启动（来源={1}，运行方式={2}）"
+  ],
+  [
+    "teleop is not in preview (state: {0})",
+    "遥操作不在预览状态（当前：{0}）"
+  ],
+  [
+    "The base should move toward the {0}.",
+    "根部应朝 {0} 方向移动。"
+  ],
+  [
+    "motors {0} are still at the old rate",
+    "舵机 {0} 仍使用原通信速率"
+  ],
+  [
+    "({0} stall(s), {1}s total this session)",
+    "（本次会话卡住 {0} 次，共 {1} 秒）"
+  ],
+  [
+    "{0} click{1} on {2} spool{3} still to ratchet",
+    "还有 {2} 个绕线轮需要收紧，共 {0} 齿"
+  ],
+  [
+    "could not follow the bus to {0} baud",
+    "无法跟随总线切换到 {0} 波特"
+  ],
+  [
+    "{0}torque off, control mode restored",
+    "{0}电机已关闭并卸力，控制模式已恢复"
+  ],
+  [
+    "joint calibrated: {0} (ratio 0.0500)",
+    "关节已校准：{0}（换算比例 0.0500）"
+  ],
+  [
+    "unknown mode {0} (configure | reset)",
+    "未知模式 {0}（应为配置或重置）"
+  ],
+  [
+    "motor current ceiling back at {0} mA",
+    "电流上限已恢复为 {0} mA"
+  ],
+  [
+    "unknown operation: {0} (available: {1})",
+    "未知任务：{0}（可用：{1}）"
+  ],
+  [
+    "offset_deg must be between {0} and {1}°",
+    "额外收线角度须为 {0} 至 {1}°"
+  ],
+  [
+    "disengaged ({0}) — holding last pose",
+    "已退出实物控制（{0}），保持最后姿态"
+  ],
+  [
+    "Square nut {0} · insert from inside",
+    "方螺母 {0} · 从内侧装入"
+  ],
+  [
+    "applied to all {0} loop joints: Kp={1}",
+    "已应用到全部 {0} 个反馈控制关节：比例系数 Kp={1}"
+  ],
+  [
+    "E-STOP pressed: {0} was not started",
+    "已按下紧急停止，未启动 {0}"
+  ],
+  [
+    "ignored pass threshold change {0}: {1}",
+    "忽略通过阈值修改 {0}：{1}"
+  ],
+  [
+    "motor {0} cleared and holding again",
+    "{0} 号舵机已清除故障，重新保持位置"
+  ],
+  [
+    "step_period_s must be {0}..{1} seconds",
+    "指令间隔须为 {0}..{1} 秒"
+  ],
+  [
+    "hand side mismatch (ui={0}, child={1})",
+    "左右手不匹配（界面={0}，子进程={1}）"
+  ],
+  [
+    "{0} is following its command again",
+    "{0} 已重新跟上目标动作"
+  ],
+  [
+    "configuring {0} {1} motors on {2} @ {3} bps",
+    "正在配置 {0} 个 {1} 舵机，串口 {2}，通信速率 {3} 波特"
+  ],
+  [
+    "reset ID {0} ({1}) → factory defaults",
+    "重置编号 {0}（{1}）→ 出厂设置"
+  ],
+  [
+    "unknown mode {0} (detect | number)",
+    "未知模式 {0}（应为检测或编号）"
+  ],
+  [
+    "no fingertip answers at module {0}",
+    "模块 {0} 没有指尖响应"
+  ],
+  [
+    "protocol mismatch (ui={0}, child={1})",
+    "通信协议不匹配（界面={0}，子进程={1}）"
+  ],
+  [
+    "note: child model {0} != ui model {1}",
+    "注意：子进程模型 {0} 与界面模型 {1} 不一致"
+  ],
+  [
+    "could not read servo profile: {0}",
+    "读取舵机运动参数失败：{0}"
+  ],
+  [
+    "calibration started: {0} steps ({1})",
+    "开始校准：共 {0} 步（{1}）"
+  ],
+  [
+    ", stalled {0}° short of the limit",
+    "，距限位还差 {0}° 时停止转动"
+  ],
+  [
+    "mid-range pose not reached on {0}",
+    "{0} 未到达行程中间位置"
+  ],
+  [
+    "Wait until {0} releases control.",
+    "等待 {0} 释放控制权。"
+  ],
+  [
+    "the controller board reports {0}",
+    "控制板报告版本为 {0}"
+  ],
+  [
+    "of {0} before it is left latched",
+    "，达到 {0} 次后将保持故障锁定"
+  ],
+  [
+    "recovered {0} times this session",
+    "本次会话已恢复 {0} 次"
+  ],
+  [
+    "motor {0} has no recorded points",
+    "{0} 号舵机没有已记录的位置点"
+  ],
+  [
+    "could not write config.yaml: {0}",
+    "写入 config.yaml 失败：{0}"
+  ],
+  [
+    "tactile stream start failed: {0}",
+    "启动触觉数据流失败：{0}"
+  ],
+  [
+    "motor bus on {0} ({1}, target {2} bps)",
+    "舵机总线：{0}（{1}，目标速率 {2} 波特）"
+  ],
+  [
+    "configured ID {0} ({1}) [simulated]",
+    "已配置编号 {0}（{1}）［模拟］"
+  ],
+  [
+    "rounds must be between 1 and {0}",
+    "轮数必须在 1 至 {0} 之间"
+  ],
+  [
+    "— wizard round {0}/{1}: calibrate —",
+    "——向导第 {0}/{1} 轮：校准——"
+  ],
+  [
+    "unsupported trajectory type: {0}",
+    "不支持的轨迹类型：{0}"
+  ],
+  [
+    "max_current_ma must be 1..{0} mA",
+    "电流上限须为 1..{0} mA"
+  ],
+  [
+    "recording continuously at {0} Hz",
+    "正在以 {0} Hz 连续录制"
+  ],
+  [
+    "frame cap reached ({0}) — saving",
+    "达到帧数上限（{0}），正在保存"
+  ],
+  [
+    "operation {0} is already running",
+    "任务 {0} 已在运行"
+  ],
+  [
+    "Prepare the {0} connector board",
+    "准备 {0} 转接板"
+  ],
+  [
+    "{0} °C — {1}% of the {2} °C rated max",
+    "{0} °C——占额定最高温度 {2} °C 的 {1}%"
+  ],
+  [
+    "could not read servo gains: {0}",
+    "读取舵机控制系数失败：{0}"
+  ],
+  [
+    "ignored {0}: this prompt takes {1}",
+    "已忽略 {0}，当前步骤只接受 {1}"
+  ],
+  [
+    "{0} {1}: {2}° in {3} s ({4}), back in {5} s ({6})",
+    "{0} {1}：在 {3} 秒内转动 {2}°（{4}），在 {5} 秒内返回（{6}）"
+  ],
+  [
+    "unknown demo: {0} (available: {1})",
+    "未知演示：{0}（可用：{1}）"
+  ],
+  [
+    "maintenance connect failed: {0}",
+    "建立维护连接失败：{0}"
+  ],
+  [
+    "teleop runner unavailable — {0}",
+    "遥操作程序不可用：{0}"
+  ],
+  [
+    "{0} {1} thumb PP without its skin",
+    "{0} {1} 拇指近端指节（PP），未装外皮"
+  ],
+  [
+    "{0} is running — stop it first",
+    "{0} 正在运行，请先停止"
+  ],
+  [
+    ", turned {0}° counterclockwise",
+    "，已逆时针转动 {0}°"
+  ],
+  [
+    "Empty keeps the hand's {0} mA.",
+    "留空则保留机械手当前的 {0} mA 上限。"
+  ],
+  [
+    "Every tendon well tensioned{0}",
+    "所有绳索张紧良好{0}"
+  ],
+  [
+    "{0} declared but not connected",
+    "已配置 {0}，但尚未连接"
+  ],
+  [
+    "pose source must be one of {0}",
+    "姿态来源必须是以下之一：{0}"
+  ],
+  [
+    "joint targets are owned by {0}",
+    "关节目标由 {0} 控制"
+  ],
+  [
+    "config read failed: motor {0} {1}",
+    "读取配置失败：舵机 {0}，{1}"
+  ],
+  [
+    "travel snapshot not saved: {0}",
+    "行程记录未保存：{0}"
+  ],
+  [
+    "no hand to reboot motor {0} on",
+    "未连接机械手，无法重启 {0} 号舵机"
+  ],
+  [
+    "— wizard round {0}/{1}: tension —",
+    "——向导第 {0}/{1} 轮：张紧——"
+  ],
+  [
+    "calibration copy not kept: {0}",
+    "未保留校准副本：{0}"
+  ],
+  [
+    "joint calibrated: {0} (ratio {1})",
+    "关节已校准：{0}（换算比例 {1}）"
+  ],
+  [
+    "teleop child exited (code {0})",
+    "遥操作子进程已退出（退出代码 {0}）"
+  ],
+  [
+    "invalid mode: {0} (expected {1})",
+    "模式无效：{0}（应为 {1}）"
+  ],
+  [
+    "hand config rejected {0} mA: {1}",
+    "机械手配置拒绝 {0} mA：{1}"
+  ],
+  [
+    ", stopping after {0} cycle(s)",
+    "，完成 {0} 个循环后停止"
+  ],
+  [
+    "trajectory {0} already exists",
+    "轨迹 {0} 已存在"
+  ],
+  [
+    "current_module must be 0..{0}",
+    "当前模块编号须为 0..{0}"
+  ],
+  [
+    "M1.4 × {0} cheese-head screw",
+    "M1.4 × {0} 圆柱头螺丝"
+  ],
+  [
+    "Ashley stopper + {0} single {1}",
+    "阿什利止索结＋{0} 个单结"
+  ],
+  [
+    "{0} link: {1} resyncs, {2} bad lrc",
+    "{0} 通信：重新同步 {1} 次，校验错误 {2} 次"
+  ],
+  [
+    "write this to all {0} motors",
+    "写入全部 {0} 个舵机"
+  ],
+  [
+    "{0} back on the config gains",
+    "{0} 已恢复配置文件中的控制系数"
+  ],
+  [
+    "{0} current along the travel",
+    "{0} 在整个行程中的电流"
+  ],
+  [
+    "unknown fault budget(s): {0}",
+    "未知故障恢复次数设置：{0}"
+  ],
+  [
+    "baud write failed: motor {0}",
+    "写入通信速率失败：舵机 {0}"
+  ],
+  [
+    "travel snapshot saved as {0}",
+    "行程记录已保存为 {0}"
+  ],
+  [
+    "{0}releasing wind-in current",
+    "{0}正在撤去收线电流"
+  ],
+  [
+    "step {0}/{1}: {2} — it becomes ID {3}",
+    "第 {0}/{1} 步：{2}，将配置为 {3} 号"
+  ],
+  [
+    "{0}: back — testing it again",
+    "{0}：已返回，重新测试"
+  ],
+  [
+    "ignored current change {0}: {1}",
+    "忽略电流修改 {0}：{1}"
+  ],
+  [
+    "sweep dataset not saved: {0}",
+    "扫描数据未保存：{0}"
+  ],
+  [
+    "playing {0}: {1} frames, {2}s at ×{3}{4}",
+    "正在播放 {0}：{1} 帧，{2} 秒，{3} 倍速{4}"
+  ],
+  [
+    "calibration also kept as {0}",
+    "校准结果另存为 {0}"
+  ],
+  [
+    "teleop forward rejected: {0}",
+    "遥操作指令被拒绝：{0}"
+  ],
+  [
+    "HIVE board: {0} highlighted",
+    "HIVE 控制板：已高亮 {0}"
+  ],
+  [
+    "Ashley stopper, stage {0}: {1}",
+    "阿什利止索结，第 {0} 步：{1}"
+  ],
+  [
+    "Could not change board: {0}",
+    "更换控制板失败：{0}"
+  ],
+  [
+    "Could not change model: {0}",
+    "切换模型失败：{0}"
+  ],
+  [
+    "applied gains to {0} joints",
+    "已将控制系数应用到 {0} 个关节"
+  ],
+  [
+    "· {0} changed from config: {1}",
+    "· {0} 个关节与配置不同：{1}"
+  ],
+  [
+    "{0} °C — {1}% of the {2}°C rating",
+    "{0} °C——占额定最高温度 {2} °C 的 {1}%"
+  ],
+  [
+    "{0}pre-conditioning tendons",
+    "{0}正在让绳索预先运动就位"
+  ],
+  [
+    "slack tolerance set to {0}°",
+    "松绳容许偏差已设为 {0}°"
+  ],
+  [
+    "frequency must be 1..{0} Hz",
+    "采样频率须为 1..{0} Hz"
+  ],
+  [
+    "6 PP + 6 AP bearings · {0}",
+    "6 个近端指节（PP）＋6 个侧摆关节（AP）轴承 · {0}"
+  ],
+  [
+    "Invalid bearing axis: {0}/{1}",
+    "轴承轴线无效：{0}/{1}"
+  ],
+  [
+    "{0} bus errors, {1} overloads",
+    "总线错误 {0} 次，过载 {1} 次"
+  ],
+  [
+    "motor {0}: {1} write failed: {2}",
+    "舵机 {0}：写入 {1} 失败：{2}"
+  ],
+  [
+    "scoring must be one of {0}",
+    "评估方式必须是以下之一：{0}"
+  ],
+  [
+    "{0}.{1} must be between {2} and {3}",
+    "{0}.{1} 必须在 {2} 至 {3} 之间"
+  ],
+  [
+    "ignored reboot request {0}",
+    "忽略重启请求 {0}"
+  ],
+  [
+    "run-in at ×{0}: one pass {1}s",
+    "以 {0} 倍速磨合，每遍 {1} 秒"
+  ],
+  [
+    "spawning teleop child: {0}",
+    "正在启动遥操作子进程：{0}"
+  ],
+  [
+    "{0} of 4 in this column. {1}",
+    "本列第 {0} / 4 个。{1}"
+  ],
+  [
+    "diagnose {0} joint sensor",
+    "诊断 {0} 关节传感器"
+  ],
+  [
+    "{0}: {1} — click for details",
+    "{0}：{1}——点击查看详情"
+  ],
+  [
+    "set the ceiling to {0} mA",
+    "将电流上限设为 {0} mA"
+  ],
+  [
+    "{0} mA of the {1} mA ceiling",
+    "当前 {0} mA，电流上限 {1} mA"
+  ],
+  [
+    "passed {0} · most slack {1}°{2}",
+    "已通过 {0} · 最大松绳量 {1}°{2}"
+  ],
+  [
+    "3D model load failed: {0}",
+    "三维模型加载失败：{0}"
+  ],
+  [
+    "profile write failed: {0}",
+    "写入运动参数失败：{0}"
+  ],
+  [
+    "motor(s) {0} answer again",
+    "舵机 {0} 已恢复响应"
+  ],
+  [
+    "{0} must be between {1} and {2}",
+    "{0} 必须在 {1} 至 {2} 之间"
+  ],
+  [
+    "slack test not saved: {0}",
+    "松绳检测结果未保存：{0}"
+  ],
+  [
+    "{0} must be between {1} and {2}{3}",
+    "{0} 必须在 {1} 至 {2}{3} 之间"
+  ],
+  [
+    "pass threshold set to {0}",
+    "通过阈值已设为 {0}"
+  ],
+  [
+    "motor {0} reboot failed: {1}",
+    "{0} 号舵机重启失败：{1}"
+  ],
+  [
+    "the reference hand {0} ({1})",
+    "参考机械手 {0}（{1}）"
+  ],
+  [
+    "finger must be one of {0}",
+    "手指必须是以下之一：{0}"
+  ],
+  [
+    "Clove hitch, stage {0}: {1}",
+    "双套结，第 {0} 步：{1}"
+  ],
+  [
+    "{0} / 32 tendons checked",
+    "已检查 {0} / 32 根绳索"
+  ],
+  [
+    "M4 nut {0} · from inside",
+    "M4 螺母 {0} · 从内侧装入"
+  ],
+  [
+    "{0} joint sensor (slot {1})",
+    "{0} 关节传感器（接口 {1}）"
+  ],
+  [
+    "· reset mode ({0} reset)",
+    "· 重置模式（已重置 {0} 个）"
+  ],
+  [
+    "Delete trajectory \"{0}\"?",
+    "删除轨迹“{0}”？"
+  ],
+  [
+    "{0}° swept of {1}° · slack {2}",
+    "已扫描 {0}° / 预计 {1}° · 松绳量 {2}"
+  ],
+  [
+    "Nothing to tension · {0}",
+    "无需张紧 · {0}"
+  ],
+  [
+    "could not reset ID {0}: {1}",
+    "重置 {0} 号舵机失败：{1}"
+  ],
+  [
+    "configured ID {0} @ {1} bps",
+    "已配置编号 {0}，通信速率 {1} 波特"
+  ],
+  [
+    "speed must be one of {0}",
+    "速度必须是以下之一：{0}"
+  ],
+  [
+    "duration_s must be {0}..{1}",
+    "运行时长须为 {0}..{1} 秒"
+  ],
+  [
+    "{0} · motor stepping @ ×{1}",
+    "{0} · 舵机分步回放，{1} 倍速"
+  ],
+  [
+    "no pyproject.toml in {0}",
+    "{0} 中没有 pyproject.toml"
+  ],
+  [
+    "Assembly photo {0} for {1}",
+    "{1} 的装配照片 {0}"
+  ],
+  [
+    "{0} standard components",
+    "{0} 标准零件"
+  ],
+  [
+    "{0}s total this session",
+    "本次会话共 {0} 秒"
+  ],
+  [
+    "{0} thermal recovery(s)",
+    "过热恢复 {0} 次"
+  ],
+  [
+    "{0} read back as {1}, not {2}",
+    "{0} 读回值为 {1}，与请求的 {2} 不一致"
+  ],
+  [
+    "Ki={0} correction_max={1}°",
+    "积分系数 Ki={0}，最大纠正角度={1}°"
+  ],
+  [
+    "{0} reports {1} (expects {2})",
+    "{0} 报告为 {1}（应为 {2}）"
+  ],
+  [
+    "{0} APs / {1} MCPs / {2} PIPs",
+    "侧摆关节 {0} / 指根关节 {1} / 指间关节 {2}"
+  ],
+  [
+    "control is owned by {0}",
+    "{0} 正在占用控制权"
+  ],
+  [
+    "unknown motor model {0}",
+    "未知舵机型号 {0}"
+  ],
+  [
+    "period_ms must be {0}..{1}",
+    "指令间隔必须为 {0}..{1} 毫秒"
+  ],
+  [
+    "control is owned by {0}",
+    "{0} 正在占用控制权"
+  ],
+  [
+    "already configured: {0}",
+    "已配置：{0}"
+  ],
+  [
+    "{0} end leaving the PP",
+    "从近端指节（PP）穿出的 {0} 端"
+  ],
+  [
+    "Guide pin {0} · 2 × 30",
+    "导向销 {0} · 2 × 30"
+  ],
+  [
+    "rescan for missing {0}",
+    "重新扫描未找到的 {0}"
+  ],
+  [
+    "all {0} motors now at {1}",
+    "全部 {0} 个舵机的通信速率已改为 {1}"
+  ],
+  [
+    "{0} changed, {1} did not:",
+    "已更改 {0} 个，未成功 {1} 个："
+  ],
+  [
+    "— but stalled {0}× for",
+    "——但曾卡住 {0} 次，持续"
+  ],
+  [
+    "set {0} on all {1} motors",
+    "将 {0} 应用到全部 {1} 个舵机"
+  ],
+  [
+    "edit {0}'s steps in 3D",
+    "在三维视图编辑 {0} 的动作步骤"
+  ],
+  [
+    "{0}: no motor answered",
+    "{0}：舵机未响应"
+  ],
+  [
+    "gain write failed: {0}",
+    "写入控制系数失败：{0}"
+  ],
+  [
+    "unknown motor_type {0}",
+    "未知舵机类型 {0}"
+  ],
+  [
+    "rebooting motor {0} ({1})",
+    "正在重启 {0} 号舵机（{1}）"
+  ],
+  [
+    ", {0} mA into the stop",
+    "，到达限位时电流 {0} mA"
+  ],
+  [
+    "waypoint #{0} captured",
+    "已记录第 {0} 个路径点"
+  ],
+  [
+    "tracking lost for {0}s",
+    "追踪已丢失 {0} 秒"
+  ],
+  [
+    "Clove hitch stage {0}",
+    "双套结第 {0} 步"
+  ],
+  [
+    "Missing pivot for {0}",
+    "找不到 {0} 的转轴"
+  ],
+  [
+    "motors {0} configured",
+    "已配置 {0} 个舵机"
+  ],
+  [
+    "{0}. {1} It has exceeded",
+    "{0}。{1} 已超过"
+  ],
+  [
+    "Last tensioned {0} ({1})",
+    "上次张紧：{0}（{1}）"
+  ],
+  [
+    "probe of {0} failed: {1}",
+    "检测 {0} 失败：{1}"
+  ],
+  [
+    "torque off — hold {0}",
+    "电机已卸力，请扶住 {0}"
+  ],
+  [
+    "{0}.{1} must be a number",
+    "{0}.{1} 必须是数字"
+  ],
+  [
+    "{0} · moving to start",
+    "{0} · 正在移动到起点"
+  ],
+  [
+    "{0}: travel {1}° of {2}° — {3}",
+    "{0}：实测行程 {1}° / 基准 {2}°——{3}"
+  ],
+  [
+    "scan: {0}, module(s) {1}",
+    "扫描：{0}，模块 {1}"
+  ],
+  [
+    "Route {0}: tendon {1}, {2}",
+    "路径 {0}：绳索 {1}，{2}"
+  ],
+  [
+    "What's new in UI {0}",
+    "界面 {0} 版本更新内容"
+  ],
+  [
+    "{0} taxels reporting",
+    "{0} 个触觉单元正在传输数据"
+  ],
+  [
+    "{0} — torque is off.",
+    "{0}——电机已关闭并卸力。"
+  ],
+  [
+    "· {0} tighter (grey)",
+    "· {0} 根偏紧（灰色）"
+  ],
+  [
+    "unknown motor id {0}",
+    "未知舵机编号 {0}"
+  ],
+  [
+    "{0} must be a number",
+    "{0} 必须是数字"
+  ],
+  [
+    "{0}: winding toward {1}",
+    "{0}：正在朝{1}收线"
+  ],
+  [
+    "operation {0} failed",
+    "任务 {0} 失败"
+  ],
+  [
+    "2 PP bearings · {0}",
+    "2 个近端指节（PP）轴承 · {0}"
+  ],
+  [
+    "2 AP bearings · {0}",
+    "2 个侧摆关节（AP）轴承 · {0}"
+  ],
+  [
+    "looking for {0} now",
+    "正在寻找 {0}"
+  ],
+  [
+    "rescanning for {0}…",
+    "正在重新扫描 {0}…"
+  ],
+  [
+    "Switch to {0} theme",
+    "切换为{0}主题"
+  ],
+  [
+    "encoders {0}/{1} @ {2} Hz",
+    "关节传感器 {0}/{1} · {2} Hz"
+  ],
+  [
+    "{0} link: port dead",
+    "{0} 通信：串口失效"
+  ],
+  [
+    "correction_max={0}°",
+    "最大纠正角度={0}°"
+  ],
+  [
+    "teleop → error: {0}",
+    "遥操作 → 错误：{0}"
+  ],
+  [
+    "unknown joints: {0}",
+    "未知关节：{0}"
+  ],
+  [
+    "detected {0} motors",
+    "检测到 {0} 个舵机"
+  ],
+  [
+    "chain verified: {0}",
+    "串联链已核对：{0}"
+  ],
+  [
+    "chain complete: {0}",
+    "串联链已完成：{0}"
+  ],
+  [
+    "survey {0} @ {1} bps: {2}",
+    "扫描 {0}，{1} 波特：{2}"
+  ],
+  [
+    "cleanup failed: {0}",
+    "结束清理失败：{0}"
+  ],
+  [
+    "scoring against {0}",
+    "正在与 {0} 对照评估"
+  ],
+  [
+    "engaged (ramp {0}s)",
+    "已接管实物，平滑过渡 {0} 秒"
+  ],
+  [
+    "Checklist item {0}",
+    "检查项 {0}"
+  ],
+  [
+    "Enlarge detail {0}",
+    "放大细节 {0}"
+  ],
+  [
+    "{0} {1} demonstration",
+    "{0} {1} 演示"
+  ],
+  [
+    "{0} AP outlet for {1}",
+    "{0} 侧摆关节（AP）的 {1} 出线口"
+  ],
+  [
+    "Use {0} background",
+    "使用 {0} 背景"
+  ],
+  [
+    "{0} {1} hand, {2} view; {3}",
+    "{0} {1} 手，{2} 视图；{3}"
+  ],
+  [
+    "{0} {1} hand assembly",
+    "{0} {1} 手装配"
+  ],
+  [
+    "tactile {0}/{1} @ {2} Hz",
+    "触觉传感器 {0}/{1} · {2} Hz"
+  ],
+  [
+    "{0} tactile sensor",
+    "{0} 触觉传感器"
+  ],
+  [
+    "diagnose motor {0}",
+    "诊断 {0} 号舵机"
+  ],
+  [
+    "{0} load reboot(s)",
+    "因负载故障重启 {0} 次"
+  ],
+  [
+    "rebase failed: {0}",
+    "重新设置基准失败：{0}"
+  ],
+  [
+    "Delete pose \"{0}\"?",
+    "删除姿态“{0}”？"
+  ],
+  [
+    "save a copy as {0}",
+    "另存副本为 {0}"
+  ],
+  [
+    "{0} (Tension step)",
+    "{0}（张紧步骤）"
+  ],
+  [
+    "teleop failed: {0}",
+    "遥操作失败：{0}"
+  ],
+  [
+    "reboot failed: {0}",
+    "重启失败：{0}"
+  ],
+  [
+    "{0} needs a number",
+    "{0} 必须填写数字"
+  ],
+  [
+    "{0}winding pass {1}/2",
+    "{0}第 {1}/2 遍收线"
+  ],
+  [
+    "failed on ID {0}: {1}",
+    "{0} 号失败：{1}"
+  ],
+  [
+    "(attempt {0}, {1} mA)",
+    "（第 {0} 次尝试，{1} mA）"
+  ],
+  [
+    "unknown source {0}",
+    "未知输入来源 {0}"
+  ],
+  [
+    "Enlarge image {0}",
+    "放大图片 {0}"
+  ],
+  [
+    "Open {0} assembly",
+    "打开 {0} 装配说明"
+  ],
+  [
+    "{0} / 16 {1} checked",
+    "已检查 {0} / 16 个{1}"
+  ],
+  [
+    "Joint bearing {0}",
+    "关节轴承 {0}"
+  ],
+  [
+    "M3 nut pocket {0}",
+    "M3 螺母槽 {0}"
+  ],
+  [
+    "— S/N {0}, board {1}",
+    "——序列号 {0}，控制板 {1}"
+  ],
+  [
+    "encoders 0/{0} — {1}",
+    "关节传感器 0/{0}——{1}"
+  ],
+  [
+    "max_current={0}mA",
+    "电流上限={0} mA"
+  ],
+  [
+    "apply failed: {0}",
+    "应用失败：{0}"
+  ],
+  [
+    "reset failed: {0}",
+    "重置失败：{0}"
+  ],
+  [
+    "guided, {0} round{1}",
+    "引导张紧，第 {0} 轮"
+  ],
+  [
+    "unknown motor {0}",
+    "未知舵机 {0}"
+  ],
+  [
+    "pose {0} is empty",
+    "姿态 {0} 为空"
+  ],
+  [
+    "no pose named {0}",
+    "找不到名为 {0} 的姿态"
+  ],
+  [
+    "{0} must map {1} to {2}",
+    "{0} 必须将 {1} 对应到 {2}"
+  ],
+  [
+    "motor family: {0}",
+    "舵机系列：{0}"
+  ],
+  [
+    "winding pass {0}/{1}",
+    "第 {0}/{1} 遍收线"
+  ],
+  [
+    "{0} hit an error",
+    "{0} 出现错误"
+  ],
+  [
+    "Reboot motor {0}",
+    "重启 {0} 号舵机"
+  ],
+  [
+    "tactile 0/{0} — {1}",
+    "触觉传感器 0/{0}——{1}"
+  ],
+  [
+    "{0} of the tower",
+    "舵机支架的{0}"
+  ],
+  [
+    "back to step {0}",
+    "返回第 {0} 步"
+  ],
+  [
+    "wrong motor: {0}",
+    "舵机不符：{0}"
+  ],
+  [
+    "MISMATCH on {0};",
+    "{0} 不一致；"
+  ],
+  [
+    "not written: {0}",
+    "未写入：{0}"
+  ],
+  [
+    "unknown mode {0}",
+    "未知模式 {0}"
+  ],
+  [
+    "Instruction {0}",
+    "说明 {0}"
+  ],
+  [
+    "{0} highlighted",
+    "已高亮 {0}"
+  ],
+  [
+    "Could not {0}: {1}",
+    "{0}失败：{1}"
+  ],
+  [
+    "off by {0}° for",
+    "偏差 {0}°，持续"
+  ],
+  [
+    "{0} joints open",
+    "{0} 个关节尚未完成"
+  ],
+  [
+    "· automatic {0}",
+    "· 自动 {0}"
+  ],
+  [
+    "{0} has no kind",
+    "{0} 缺少任务类型"
+  ],
+  [
+    "Chapters · {0}",
+    "章节 · {0}"
+  ],
+  [
+    "Knot stage {0}",
+    "绳结第 {0} 步"
+  ],
+  [
+    "+ {0} optional",
+    "＋{0} 个可选件"
+  ],
+  [
+    "TP bearing {0}",
+    "拇指根部（TP）轴承 {0}"
+  ],
+  [
+    "Fan fixing {0}",
+    "风扇固定点 {0}"
+  ],
+  [
+    "Could not {0}.",
+    "{0}失败。"
+  ],
+  [
+    "{0} link: down",
+    "{0} 通信：已断开"
+  ],
+  [
+    "change all {0}",
+    "更改全部 {0} 个舵机"
+  ],
+  [
+    "{0} (address {1})",
+    "{0}（地址 {1}）"
+  ],
+  [
+    "{0} must be 0–{1}",
+    "{0} 必须在 0–{1} 之间"
+  ],
+  [
+    "Pull {0}° more",
+    "再收线 {0}°"
+  ],
+  [
+    "all finger {0}",
+    "所有手指的 {0}"
+  ],
+  [
+    "Promote to {0}",
+    "设为基准 {0}"
+  ],
+  [
+    "{0} frames · {1}s",
+    "{0} 帧 · {1} 秒"
+  ],
+  [
+    "Use saved {0}",
+    "使用已保存的 {0}"
+  ],
+  [
+    "Quantity: {0}",
+    "数量：{0}"
+  ],
+  [
+    "Pin · 2 × {0}",
+    "销轴 · 2 × {0}"
+  ],
+  [
+    "{0} (unknown)",
+    "{0}（未知）"
+  ],
+  [
+    "Automatic {0}",
+    "自动校准 {0} 个"
+  ],
+  [
+    "· winding {0}",
+    "· {0}收线"
+  ],
+  [
+    "{0} → error: {1}",
+    "{0} → 错误：{1}"
+  ],
+  [
+    "Enlarge {0} {1}",
+    "放大 {0} {1}"
+  ],
+  [
+    "Enlarged {0}",
+    "已放大 {0}"
+  ],
+  [
+    "Editing: {0}",
+    "正在编辑：{0}"
+  ],
+  [
+    "{0} movement",
+    "{0} 动作"
+  ],
+  [
+    "diagnose {0}",
+    "诊断 {0}"
+  ],
+  [
+    "{0} °C max (",
+    "最高 {0} °C（"
+  ],
+  [
+    "motor ID {0}",
+    "舵机编号 {0}"
+  ],
+  [
+    "{0}: Kp={1} Ki={2}",
+    "{0}：比例系数 Kp={1}，积分系数 Ki={2}"
+  ],
+  [
+    ", {0} at {1} mA",
+    "，{0} 使用 {1} mA"
+  ],
+  [
+    "at {0}° each",
+    "每齿 {0}°"
+  ],
+  [
+    "· manual {0}",
+    "· 手动 {0}"
+  ],
+  [
+    "motor {0}{1} — {2}",
+    "舵机 {0}{1}——{2}"
+  ],
+  [
+    "{0} failed: {1}",
+    "{0} 失败：{1}"
+  ],
+  [
+    "joints {0}Hz",
+    "关节数据 {0} Hz"
+  ],
+  [
+    "taxels {0}Hz",
+    "触觉数据 {0} Hz"
+  ],
+  [
+    "teleop → {0}{1}",
+    "遥操作 → {0}{1}"
+  ],
+  [
+    "motor ID {0}",
+    "舵机编号 {0}"
+  ],
+  [
+    "saved as {0}",
+    "已保存为 {0}"
+  ],
+  [
+    "(was {0} mA)",
+    "（原为 {0} mA）"
+  ],
+  [
+    "state → {0}{1}",
+    "设备状态 → {0}{1}"
+  ],
+  [
+    "STEP {0} / {1}",
+    "第 {0} / {1} 步"
+  ],
+  [
+    "· Motor {0}",
+    "· 舵机 {0}"
+  ],
+  [
+    "Enlarge {0}",
+    "放大 {0}"
+  ],
+  [
+    "Restore {0}",
+    "恢复 {0}"
+  ],
+  [
+    "{0} {1} screw {2}",
+    "{0} {1} 螺丝 {2}"
+  ],
+  [
+    "running {0}",
+    "正在运行 {0}"
+  ],
+  [
+    "E-STOP: {0}",
+    "紧急停止：{0}"
+  ],
+  [
+    "motors {0}/{1}",
+    "在线舵机 {0}/{1}"
+  ],
+  [
+    "— last: {0}",
+    "——最近一次：{0}"
+  ],
+  [
+    "{0} WARNING{1}",
+    "{0} 个警告"
+  ],
+  [
+    "{0} is now {1}",
+    "{0} 已设为 {1}"
+  ],
+  [
+    "{0} ~{1} click{2}",
+    "{0} 约 {1} 齿"
+  ],
+  [
+    "{0} min · ×{1}{2}",
+    "{0} 分钟 · {1} 倍速{2}"
+  ],
+  [
+    "~{0} clicks",
+    "约 {0} 齿"
+  ],
+  [
+    "Testing {0}{1}",
+    "正在测试 {0}{1}"
+  ],
+  [
+    "{0} ({1}° off)",
+    "{0}（偏差 {1}°）"
+  ],
+  [
+    "{0} set to {1}{2}",
+    "{0} 已设为 {1}{2}"
+  ],
+  [
+    "hand → {0}",
+    "机械手 → {0}"
+  ],
+  [
+    "Locate {0}",
+    "定位 {0}"
+  ],
+  [
+    "Tendon {0}",
+    "绳索 {0}"
+  ],
+  [
+    "· {0} warm",
+    "· {0} 个温度偏高"
+  ],
+  [
+    "({0}s ago)",
+    "（{0} 秒前）"
+  ],
+  [
+    "{0} logged",
+    "已记录 {0} 次"
+  ],
+  [
+    "delete {0}",
+    "删除 {0}"
+  ],
+  [
+    "replay {0}",
+    "回放 {0}"
+  ],
+  [
+    "Manual {0}",
+    "手动校准 {0} 个"
+  ],
+  [
+    "{0}, fits {1}",
+    "{0}，适用于 {1}"
+  ],
+  [
+    "Set {0} → {1}",
+    "设置 {0} → {1}"
+  ],
+  [
+    "module {0}",
+    "模块 {0}"
+  ],
+  [
+    "· fits {0}",
+    "· 适用于 {0}"
+  ],
+  [
+    "~{0} click{1}",
+    "约 {0} 齿"
+  ],
+  [
+    "{0} finger",
+    "{0}"
+  ],
+  [
+    "· pass {0}",
+    "· 第 {0} 遍"
+  ],
+  [
+    "{0} curves",
+    "{0} 曲线"
+  ],
+  [
+    "· auto {0}",
+    "· 自动 {0}"
+  ],
+  [
+    "camera {0}",
+    "摄像头 {0}"
+  ],
+  [
+    "auto ({0})",
+    "自动（{0}）"
+  ],
+  [
+    "{0} → done",
+    "{0} → 完成"
+  ],
+  [
+    "motor {0}{1}",
+    "舵机 {0}{1}"
+  ],
+  [
+    "Index {0}",
+    "食指 {0}"
+  ],
+  [
+    "Motor {0}",
+    "舵机 {0}"
+  ],
+  [
+    "motor {0}",
+    "舵机 {0}"
+  ],
+  [
+    "{0}° of {1}°",
+    "{0}° / {1}°"
+  ],
+  [
+    "{0} ERROR{1}",
+    "{0} 个错误"
+  ],
+  [
+    "meas {0}{1}°",
+    "实测 {0}{1}°"
+  ],
+  [
+    "trim {0}{1}°",
+    "微调 {0}{1}°"
+  ],
+  [
+    "apply {0}",
+    "应用 {0}"
+  ],
+  [
+    "{0} slack",
+    "松绳量 {0}"
+  ],
+  [
+    "Go to {0}",
+    "前往 {0}"
+  ],
+  [
+    "Round {0}",
+    "第 {0} 轮"
+  ],
+  [
+    "{0} round{1}",
+    "{0} 轮"
+  ],
+  [
+    "hw {0} ·",
+    "硬件 {0} ·"
+  ],
+  [
+    "Tool {0}",
+    "工具 {0}"
+  ],
+  [
+    "Edit {0}",
+    "编辑 {0}"
+  ],
+  [
+    "Part {0}",
+    "零件 {0}"
+  ],
+  [
+    "{0} link",
+    "{0} 通信连接"
+  ],
+  [
+    "{0}° raw",
+    "原始角度 {0}°"
+  ],
+  [
+    "{0}° for",
+    "偏差 {0}°，持续"
+  ],
+  [
+    "play {0}",
+    "播放 {0}"
+  ],
+  [
+    "{0} open",
+    "{0} 个未完成"
+  ],
+  [
+    "· vs {0}",
+    "· 对比 {0}"
+  ],
+  [
+    "· {0} mA",
+    "· {0} mA"
+  ],
+  [
+    "Hold {0}",
+    "扶住 {0}"
+  ],
+  [
+    "~{0} clk",
+    "约 {0} 齿"
+  ],
+  [
+    "show {0}",
+    "显示 {0}"
+  ],
+  [
+    "stop {0}",
+    "停止 {0}"
+  ],
+  [
+    "ok ·{0}",
+    "正常 ·{0}"
+  ],
+  [
+    "{0} DP",
+    "{0} 末节（DP）"
+  ],
+  [
+    "{0} PP",
+    "{0} 近端指节（PP）"
+  ],
+  [
+    "{0} AP",
+    "{0} 侧摆关节（AP）"
+  ],
+  [
+    "AP-{0}",
+    "侧摆关节（AP）-{0}"
+  ],
+  [
+    "ID {0}",
+    "编号 {0}"
+  ],
+  [
+    "{0} of",
+    "{0} / 总计"
+  ]
+]

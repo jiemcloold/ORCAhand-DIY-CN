@@ -1,0 +1,2292 @@
+[
+  {
+    "id": 0,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "int | None"
+  },
+  {
+    "id": 1,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "tuple[int, int]"
+  },
+  {
+    "id": 2,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no encoder anchor for {0} — recalibrate {1} to capture the anchor; until then the joint runs open-loop"
+  },
+  {
+    "id": 3,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "applied default motion profile to %d motors: %s rad/s, %.1f rad/s^2 (velocity is half each motor's own ceiling)"
+  },
+  {
+    "id": 4,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "str | None"
+  },
+  {
+    "id": 5,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "list[float] | None"
+  },
+  {
+    "id": 6,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "bare motor mode has no hand to version"
+  },
+  {
+    "id": 7,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "an operation is running — stop it before changing the hardware version"
+  },
+  {
+    "id": 8,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "an operation is running — stop it before disconnecting"
+  },
+  {
+    "id": 9,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "pose source must be one of {0}"
+  },
+  {
+    "id": 10,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "hand not connected"
+  },
+  {
+    "id": 11,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no motor bus in this session"
+  },
+  {
+    "id": 12,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "joint-feedback loop not running"
+  },
+  {
+    "id": 13,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no tactile sensors in this session"
+  },
+  {
+    "id": 14,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "torque is disabled — enable it first"
+  },
+  {
+    "id": 15,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "control is owned by {0} — stop it first"
+  },
+  {
+    "id": 16,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "bare motor mode has no joints to command — use direct motor control"
+  },
+  {
+    "id": 17,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "direct motor mode is armed — joint targets are suspended (loop writes paused); disarm it first"
+  },
+  {
+    "id": 18,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "joint targets are owned by {0}"
+  },
+  {
+    "id": 19,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "unknown joints: {0}"
+  },
+  {
+    "id": 20,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "joint loop controls no joints"
+  },
+  {
+    "id": 21,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "joints not under the feedback loop (gains do not apply): {0}; tunable joints: {1}"
+  },
+  {
+    "id": 22,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no config gains recorded for this session"
+  },
+  {
+    "id": 23,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "unknown fault budget(s): {0}"
+  },
+  {
+    "id": 24,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no current ceiling written to motors %s — not declared as having a current register"
+  },
+  {
+    "id": 25,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "unknown motor {0}"
+  },
+  {
+    "id": 26,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no profile values given"
+  },
+  {
+    "id": 27,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "this motor family does not expose servo trajectory limits"
+  },
+  {
+    "id": 28,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no gain values given"
+  },
+  {
+    "id": 29,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "this motor family does not expose servo gains"
+  },
+  {
+    "id": 30,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "this motor family has no reboot instruction"
+  },
+  {
+    "id": 31,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "per-motor torque is a bare-mode bench control"
+  },
+  {
+    "id": 32,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "unknown motor id {0}"
+  },
+  {
+    "id": 33,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "motor ranges are a bare-mode bench control"
+  },
+  {
+    "id": 34,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "range limits must be finite"
+  },
+  {
+    "id": 35,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "the two limits are the same position — move the motor between setting them"
+  },
+  {
+    "id": 36,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "range {0}..{1} rad is outside the motor's travel ({2} to {3} rad)"
+  },
+  {
+    "id": 37,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "editing configuration registers is a bare-bench control: on an assembled hand an id change orphans a joint from its config"
+  },
+  {
+    "id": 38,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "this motor family declares no editable registers"
+  },
+  {
+    "id": 39,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "id {0} is already on this bus; two motors on one id means one silently takes the other's commands"
+  },
+  {
+    "id": 40,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "these are EEPROM registers and need torque off"
+  },
+  {
+    "id": 41,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "{0} is not a rate this family supports ({1})"
+  },
+  {
+    "id": 42,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "this orca_core cannot report which rates the port's transport carries, and a rate it will not follow strands every motor on the bus. Update orca_core to 0.5.3 or newer and reconnect"
+  },
+  {
+    "id": 43,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "the transport on this port cannot carry {0} baud, so every motor moved there would be unreachable. It carries {1}"
+  },
+  {
+    "id": 44,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "baud lives in EEPROM and needs torque off"
+  },
+  {
+    "id": 45,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "motor declarations are a bare-mode bench control"
+  },
+  {
+    "id": 46,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "unknown motor model {0}"
+  },
+  {
+    "id": 47,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "recorded points are a bare-mode bench control"
+  },
+  {
+    "id": 48,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "recorded points must be finite"
+  },
+  {
+    "id": 49,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "interp_steps must be {0}..{1} ({2} = move directly from each point to the next)"
+  },
+  {
+    "id": 50,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "max_settle_ms must be 1..60000 (omit it to wait for every motor)"
+  },
+  {
+    "id": 51,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "period_ms must be {0}..{1}"
+  },
+  {
+    "id": 52,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "playback is a bare-mode bench control"
+  },
+  {
+    "id": 53,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "motor {0} has no recorded points"
+  },
+  {
+    "id": 54,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "{0} rad is outside this motor's travel ({1} to {2} rad)"
+  },
+  {
+    "id": 55,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "{0} rad is outside the range found for this motor ({1} to {2} rad) — clear the range to command past it"
+  },
+  {
+    "id": 56,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "position must be finite"
+  },
+  {
+    "id": 57,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "refusing a {0} rad move — direct moves are capped at {1} rad from the current position"
+  },
+  {
+    "id": 58,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no joint angles available — capture needs joint encoders, or motors with a completed calibration"
+  },
+  {
+    "id": 59,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "pose {0} is empty"
+  },
+  {
+    "id": 60,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "invalid mode: {0} (expected {1})"
+  },
+  {
+    "id": 61,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "reading travel baselines failed"
+  },
+  {
+    "id": 62,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "estimating slack from the calibration failed"
+  },
+  {
+    "id": 63,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "reading slack tests failed"
+  },
+  {
+    "id": 64,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "reading tension sweeps failed"
+  },
+  {
+    "id": 65,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not write config.yaml: {0}"
+  },
+  {
+    "id": 66,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "default motion profile not applied: %s"
+  },
+  {
+    "id": 67,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "control is owned by {0}"
+  },
+  {
+    "id": 68,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "release_control(%s) ignored — owner is %s"
+  },
+  {
+    "id": 69,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "estop: bench playback stop failed"
+  },
+  {
+    "id": 70,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "estop: disable_torque failed"
+  },
+  {
+    "id": 71,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not apply the %d mA current ceiling"
+  },
+  {
+    "id": 72,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not apply servo gains"
+  },
+  {
+    "id": 73,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not apply servo profiles"
+  },
+  {
+    "id": 74,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not read servo profile: {0}"
+  },
+  {
+    "id": 75,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "profile write failed: {0}"
+  },
+  {
+    "id": 76,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not read servo gains: {0}"
+  },
+  {
+    "id": 77,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "profile limits unavailable"
+  },
+  {
+    "id": 78,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "gain write failed: {0}"
+  },
+  {
+    "id": 79,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "hand config rejected {0} mA: {1}"
+  },
+  {
+    "id": 80,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "motor {0}: {1} write failed: {2}"
+  },
+  {
+    "id": 81,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not establish what the transport carries"
+  },
+  {
+    "id": 82,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not follow the bus to %d baud"
+  },
+  {
+    "id": 83,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "could not repoint the bench at motor %s"
+  },
+  {
+    "id": 84,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "bench playback: not every motor arrived"
+  },
+  {
+    "id": 85,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "bench playback: arrival wait failed"
+  },
+  {
+    "id": 86,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "direct motor mode is not armed"
+  },
+  {
+    "id": 87,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "no pose named {0}"
+  },
+  {
+    "id": 88,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "tactile stream autostart failed"
+  },
+  {
+    "id": 89,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "tactile stream start failed: {0}"
+  },
+  {
+    "id": 90,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "estop: teleop stop failed"
+  },
+  {
+    "id": 91,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "estop: operation stop failed"
+  },
+  {
+    "id": 92,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "estop: sweeper stop failed"
+  },
+  {
+    "id": 93,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "reboot failed: {0}"
+  },
+  {
+    "id": 94,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "motor %d rebooted but its torque could not be restored"
+  },
+  {
+    "id": 95,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "resume_writes failed leaving direct motor mode"
+  },
+  {
+    "id": 96,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "config read failed: motor %s %s"
+  },
+  {
+    "id": 97,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "baud write failed: motor %s"
+  },
+  {
+    "id": 98,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "bench playback write failed (motor %s)"
+  },
+  {
+    "id": 99,
+    "file": "vendor/ui/orca_ui/hand/service.py",
+    "text": "{0} needs a number"
+  },
+  {
+    "id": 100,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "calibration started: {0} steps ({1})"
+  },
+  {
+    "id": 101,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "calibration complete"
+  },
+  {
+    "id": 102,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "manual calibration started: {0} hardstops in {1} steps"
+  },
+  {
+    "id": 103,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "manual calibration complete"
+  },
+  {
+    "id": 104,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "holding — tension the spools, then click Release"
+  },
+  {
+    "id": 105,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "hold released — torque off, control mode restored"
+  },
+  {
+    "id": 106,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "travel snapshot saved as {0}"
+  },
+  {
+    "id": 107,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "winding tendons until the motors stall"
+  },
+  {
+    "id": 108,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "ramping current down before the hold"
+  },
+  {
+    "id": 109,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "{0}motors holding — tension the spools"
+  },
+  {
+    "id": 110,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "finger motors turned {0}° counterclockwise"
+  },
+  {
+    "id": 111,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "{0}torque off, control mode restored"
+  },
+  {
+    "id": 112,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "back to step {0}"
+  },
+  {
+    "id": 113,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "travel snapshot not saved: {0}"
+  },
+  {
+    "id": 114,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "{0}pre-conditioning tendons"
+  },
+  {
+    "id": 115,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "{0}winding pass {1}/2"
+  },
+  {
+    "id": 116,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "{0}releasing wind-in current"
+  },
+  {
+    "id": 117,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "taking the hand into maintenance"
+  },
+  {
+    "id": 118,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "joint calibrated: {0} (ratio 0.0500)"
+  },
+  {
+    "id": 119,
+    "file": "vendor/ui/orca_ui/hand/operations/simulated.py",
+    "text": "opening motor-only connection"
+  },
+  {
+    "id": 120,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "unknown mode {0} (configure | reset)"
+  },
+  {
+    "id": 121,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "motor reset requires explicit confirmation (params.confirm = true)"
+  },
+  {
+    "id": 122,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "this hand config declares no motor_ids"
+  },
+  {
+    "id": 123,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "unknown motor_type {0}"
+  },
+  {
+    "id": 124,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "Motors {0} answer but the chain before them is incomplete. If a motor before them is loose, stop and fix it. If they are leftovers from another hand, reset them to factory defaults and continue."
+  },
+  {
+    "id": 125,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "Reset and continue"
+  },
+  {
+    "id": 126,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "configuring {0} {1} motors on {2} @ {3} bps"
+  },
+  {
+    "id": 127,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "taking the bus into maintenance"
+  },
+  {
+    "id": 128,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "motor bus on {0} ({1}, target {2} bps)"
+  },
+  {
+    "id": 129,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "reset ID {0} ({1}) → factory defaults"
+  },
+  {
+    "id": 130,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "reverting motors to factory defaults (ID {0}, {1} bps) — connect motors, stop when done"
+  },
+  {
+    "id": 131,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "the board"
+  },
+  {
+    "id": 132,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "motor ID {0}"
+  },
+  {
+    "id": 133,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "configured ID {0} ({1}) [simulated]"
+  },
+  {
+    "id": 134,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "all motors configured — ready for operation"
+  },
+  {
+    "id": 135,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "reverting motors to factory defaults [simulated] — stop when done"
+  },
+  {
+    "id": 136,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "reset ID {0} → factory defaults [simulated]"
+  },
+  {
+    "id": 137,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "no motor bus port found — check the USB connection (the HIVE board must be powered and plugged in)"
+  },
+  {
+    "id": 138,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "detected {0} motors"
+  },
+  {
+    "id": 139,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "nothing new for {0} s — also sweeping the other baud rates from now on"
+  },
+  {
+    "id": 140,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "{0} motor(s) reset — connect the next one, or stop when done"
+  },
+  {
+    "id": 141,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "step {0}/{1}: connect a factory-fresh {2} to {3} — it becomes ID {4}"
+  },
+  {
+    "id": 142,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "turn the board off"
+  },
+  {
+    "id": 143,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "connect a factory-fresh {0} to {1}, then turn the board back on"
+  },
+  {
+    "id": 144,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "turn the board back on"
+  },
+  {
+    "id": 145,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "already configured: {0}"
+  },
+  {
+    "id": 146,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "waiting for a factory-default {0} (→ ID {1})"
+  },
+  {
+    "id": 147,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "probing the motor family at factory defaults"
+  },
+  {
+    "id": 148,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "could not detect the motor family (nothing at factory defaults on the bus) — set motor_type in the hand config.yaml or pass it explicitly"
+  },
+  {
+    "id": 149,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "connect the motor"
+  },
+  {
+    "id": 150,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "could not reset ID {0}: {1}"
+  },
+  {
+    "id": 151,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "bus error while resetting — retrying: {0}"
+  },
+  {
+    "id": 152,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "step {0}/{1}: {2} — it becomes ID {3}"
+  },
+  {
+    "id": 153,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "configured ID {0} @ {1} bps"
+  },
+  {
+    "id": 154,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "chain verified: {0}"
+  },
+  {
+    "id": 155,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "chain complete: {0}"
+  },
+  {
+    "id": 156,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "board back on"
+  },
+  {
+    "id": 157,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "scanning for a factory-default {0} → ID {1}"
+  },
+  {
+    "id": 158,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "found a factory-default {0} → programming as ID {1}"
+  },
+  {
+    "id": 159,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "wrong model for ID {0} — swap it, still scanning"
+  },
+  {
+    "id": 160,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "wrong motor: {0}"
+  },
+  {
+    "id": 161,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "a second factory-default motor is answering at {0} bps — only one may be connected while ID {1} is programmed"
+  },
+  {
+    "id": 162,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "— a motor at an unusual ID and rate? stop and run scripts/configure_motor_chain.py --scan"
+  },
+  {
+    "id": 163,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "still scanning for a factory-default {0} → ID {1} ({2} s); checked {3}{4}"
+  },
+  {
+    "id": 164,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "; other rates join after 30 s"
+  },
+  {
+    "id": 165,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "survey {0} @ {1} bps: {2}"
+  },
+  {
+    "id": 166,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "the factory defaults"
+  },
+  {
+    "id": 167,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "found a motor at the default ID already at the target baud (an interrupted run) — finishing it as ID {0}"
+  },
+  {
+    "id": 168,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "ID {0} ({1} @ {2} bps) is not part of this chain — reset to factory defaults, programming it next"
+  },
+  {
+    "id": 169,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "could not reset ID {0} @ {1} bps: {2} — unplug it"
+  },
+  {
+    "id": 170,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "configured motor(s) {0} stopped answering — check their connectors and power"
+  },
+  {
+    "id": 171,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "configured motor(s) {0} stopped answering"
+  },
+  {
+    "id": 172,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "; {0} behind the gap rejoin once it closes"
+  },
+  {
+    "id": 173,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "chain is now {0}: {1} dropped off — reconnect, or plug a fresh motor into that slot{2}"
+  },
+  {
+    "id": 174,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "motor(s) {0} answer again"
+  },
+  {
+    "id": 175,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "motor {0} answers again — carrying on"
+  },
+  {
+    "id": 176,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "{0} disappeared — check the USB cable and board power; waiting for it to come back"
+  },
+  {
+    "id": 177,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "{0} disappeared while waiting for ID {1}"
+  },
+  {
+    "id": 178,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "baud rate"
+  },
+  {
+    "id": 179,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "motor did not take the {0} write (attempt {1}) — retrying"
+  },
+  {
+    "id": 180,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "bus error while scanning (attempt {0}): {1} — trying again"
+  },
+  {
+    "id": 181,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "{0} — re-reading the chain from the bus"
+  },
+  {
+    "id": 182,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "the bus does not switch to {0} bps (the chain's own motors {1} answered there); that rate is skipped from now on"
+  },
+  {
+    "id": 183,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "chain check missed {0} — scanning again"
+  },
+  {
+    "id": 184,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "model number {0} is not in the lookup table (reported {1}); accepting it as {2}"
+  },
+  {
+    "id": 185,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "probe of {0} failed: {1}"
+  },
+  {
+    "id": 186,
+    "file": "vendor/ui/orca_ui/hand/operations/chain.py",
+    "text": "failed on ID {0}: {1}"
+  },
+  {
+    "id": 187,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "Every joint tested — finish, or go back and test the last joint again"
+  },
+  {
+    "id": 188,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "Hold {0} still so the joint cannot move, then test"
+  },
+  {
+    "id": 189,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "no motor bus — the slack test needs motors"
+  },
+  {
+    "id": 190,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "the installed orca_core has no slack test"
+  },
+  {
+    "id": 191,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "joints must be a non-empty list of this hand's finger joints"
+  },
+  {
+    "id": 192,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "{0} must be between {1} and {2}"
+  },
+  {
+    "id": 193,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "ignored {0}: this prompt takes {1}"
+  },
+  {
+    "id": 194,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "torque off — hold {0}"
+  },
+  {
+    "id": 195,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "torque off — every joint tested"
+  },
+  {
+    "id": 196,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "slack test saved"
+  },
+  {
+    "id": 197,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "slack test not saved: {0}"
+  },
+  {
+    "id": 198,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "{0} must be a number"
+  },
+  {
+    "id": 199,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "slack test on {0} joints, one at a time, joint held"
+  },
+  {
+    "id": 200,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "— calibration is blocked until a passing test"
+  },
+  {
+    "id": 201,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "torque off, control mode restored"
+  },
+  {
+    "id": 202,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "{0}: winding toward {1}"
+  },
+  {
+    "id": 203,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "{0} {1}: {2}° in {3} s ({4}), back in {5} s ({6})"
+  },
+  {
+    "id": 204,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "{0}: back — testing it again"
+  },
+  {
+    "id": 205,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "cleanup failed: {0}"
+  },
+  {
+    "id": 206,
+    "file": "vendor/ui/orca_ui/hand/operations/slack_test.py",
+    "text": "— too slack"
+  },
+  {
+    "id": 207,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "Torque off — pose the hand for the next finger"
+  },
+  {
+    "id": 208,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "Drive the highlighted joints through their full range"
+  },
+  {
+    "id": 209,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "Range check scored"
+  },
+  {
+    "id": 210,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "Tension carefully with the ratchet tool — do not overtension"
+  },
+  {
+    "id": 211,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "current limits ({0}), asked→held mA:{1} {2}"
+  },
+  {
+    "id": 212,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "currents drawn while checking {0}, peak/mean mA: {1}"
+  },
+  {
+    "id": 213,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "MISMATCH on {0};"
+  },
+  {
+    "id": 214,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "no motor bus — tensioning needs motors"
+  },
+  {
+    "id": 215,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "the installed orca_core has no guided tensioning"
+  },
+  {
+    "id": 216,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "scoring must be one of {0}"
+  },
+  {
+    "id": 217,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "start_at must be 'tension' or omitted"
+  },
+  {
+    "id": 218,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "guided tensioning needs v2.1 hardware — use simple tensioning, or start it with any_hardware"
+  },
+  {
+    "id": 219,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "rebooting motor {0} ({1})"
+  },
+  {
+    "id": 220,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "scoring against {0}"
+  },
+  {
+    "id": 221,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "{0} must be between {1} and {2}{3}"
+  },
+  {
+    "id": 222,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "{0} must map {1} to {2}"
+  },
+  {
+    "id": 223,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "ratchet_joints must map this hand's finger joints to {pct, clicks}"
+  },
+  {
+    "id": 224,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "opened with a ratchet list: straight to the ratchet"
+  },
+  {
+    "id": 225,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "opening at the first stage"
+  },
+  {
+    "id": 226,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "slack tolerance set to {0}°"
+  },
+  {
+    "id": 227,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "pass threshold set to {0}"
+  },
+  {
+    "id": 228,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "no hand to reboot motor %d on"
+  },
+  {
+    "id": 229,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "ignored a reboot of motor {0}: only a faulted motor, while the motors hold"
+  },
+  {
+    "id": 230,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "motor {0} did not answer after its reboot — check its cable and power"
+  },
+  {
+    "id": 231,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "{0} set to {1}{2}"
+  },
+  {
+    "id": 232,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "the shared v2.1 baseline"
+  },
+  {
+    "id": 233,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "{0}.{1} must be between {2} and {3}"
+  },
+  {
+    "id": 234,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "ratchet_joints values must be numbers"
+  },
+  {
+    "id": 235,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "unknown group or out of range"
+  },
+  {
+    "id": 236,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "ignored pass threshold change %r: %s"
+  },
+  {
+    "id": 237,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "ignored reboot request %r"
+  },
+  {
+    "id": 238,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "motor {0} reboot failed: {1}"
+  },
+  {
+    "id": 239,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "motor {0} re-latched {1} at once — the cause is still there"
+  },
+  {
+    "id": 240,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "{0}: tested again, its earlier pass dropped"
+  },
+  {
+    "id": 241,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "ignored current change %r: %s"
+  },
+  {
+    "id": 242,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "the reference hand {0} ({1})"
+  },
+  {
+    "id": 243,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "{0}.{1} must be a number"
+  },
+  {
+    "id": 244,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "Finish anyway"
+  },
+  {
+    "id": 245,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "motor {0} ({1}) has latched {2} and is not holding — reboot it to continue"
+  },
+  {
+    "id": 246,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "joints within their slack tolerance"
+  },
+  {
+    "id": 247,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "motors reached their travel"
+  },
+  {
+    "id": 248,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "motor {0} cleared and holding again"
+  },
+  {
+    "id": 249,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "resumed saved progress: {0} joints scored over {1} earlier round(s)"
+  },
+  {
+    "id": 250,
+    "file": "vendor/ui/orca_ui/hand/operations/guided_tension.py",
+    "text": "continuing after {0} earlier round(s); every joint is checked again"
+  },
+  {
+    "id": 251,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "{0}: {1} mA over the travel{2}, dead band {3}°{4}"
+  },
+  {
+    "id": 252,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": ", stalled {0}° short of the limit"
+  },
+  {
+    "id": 253,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": ", {0} mA into the stop"
+  },
+  {
+    "id": 254,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "no motor bus — the sweep needs motors"
+  },
+  {
+    "id": 255,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "the installed orca_core has no tension sweep"
+  },
+  {
+    "id": 256,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "repeats must be an integer from 1 to {0}"
+  },
+  {
+    "id": 257,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "saved as {0}"
+  },
+  {
+    "id": 258,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "name: 1-40 letters, digits, _ . -"
+  },
+  {
+    "id": 259,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "sweep dataset not saved: {0}"
+  },
+  {
+    "id": 260,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "motor family: {0}"
+  },
+  {
+    "id": 261,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "mid-range pose not reached on {0}"
+  },
+  {
+    "id": 262,
+    "file": "vendor/ui/orca_ui/hand/operations/tension_sweep.py",
+    "text": "sweeping {0} joints limit to limit and back"
+  },
+  {
+    "id": 263,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "rounds must be between 1 and {0}"
+  },
+  {
+    "id": 264,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "rounds must be an integer"
+  },
+  {
+    "id": 265,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "— wizard round {0}/{1}: tension —"
+  },
+  {
+    "id": 266,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "— wizard round {0}/{1}: calibrate —"
+  },
+  {
+    "id": 267,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "encoder client unavailable — skipping anchor pass: {0}"
+  },
+  {
+    "id": 268,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "Round {0}/{1} complete — run another tension + calibration round?"
+  },
+  {
+    "id": 269,
+    "file": "vendor/ui/orca_ui/hand/operations/wizard.py",
+    "text": "wizard finished early by user"
+  },
+  {
+    "id": 270,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "list[int] | tuple"
+  },
+  {
+    "id": 271,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "float | None"
+  },
+  {
+    "id": 272,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "playback needs motors"
+  },
+  {
+    "id": 273,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "max_cycles must be at least 1, or null to loop until stopped"
+  },
+  {
+    "id": 274,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "playing {0}: {1} frames, {2}s at ×{3}{4}"
+  },
+  {
+    "id": 275,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "holding at {0} waypoint(s) until the hand arrives (≤{1}s each)"
+  },
+  {
+    "id": 276,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "max_cycles must be a whole number of cycles, or null to loop until stopped"
+  },
+  {
+    "id": 277,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "{0} · moving to start"
+  },
+  {
+    "id": 278,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": ", stopping after {0} cycle(s)"
+  },
+  {
+    "id": 279,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "requested {0} cycle(s) complete — stopping playback"
+  },
+  {
+    "id": 280,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "unsupported trajectory type: {0}"
+  },
+  {
+    "id": 281,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "recorded for hand_type={0}, connected is {1}"
+  },
+  {
+    "id": 282,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "continuous recording is missing sampling_frequency_hz"
+  },
+  {
+    "id": 283,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "speed must be one of {0}"
+  },
+  {
+    "id": 284,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "trajectory contains no frames"
+  },
+  {
+    "id": 285,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "motor recording is empty"
+  },
+  {
+    "id": 286,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "hand is NOT calibrated — replaying raw motor positions as recorded; only valid on the hand and power cycle they were captured on"
+  },
+  {
+    "id": 287,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "unknown demo: {0} (available: {1})"
+  },
+  {
+    "id": 288,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "cycles must be between 1 and 10"
+  },
+  {
+    "id": 289,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "calibrate the hand before the run-in"
+  },
+  {
+    "id": 290,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "duration_s must be {0}..{1}"
+  },
+  {
+    "id": 291,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "run-in: first pass at ×{0} ({1}s), then ×{2}"
+  },
+  {
+    "id": 292,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "run-in at ×{0}: one pass {1}s"
+  },
+  {
+    "id": 293,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "{0}: not every motor arrived within {1}s ({2})"
+  },
+  {
+    "id": 294,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": ", until stopped"
+  },
+  {
+    "id": 295,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "motor-waypoint replay needs a calibrated hand — calibrate first, or pass allow_uncalibrated if the recording was made on this hand in its current state"
+  },
+  {
+    "id": 296,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "recorded motor order does not match the connected hand config"
+  },
+  {
+    "id": 297,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "replay joint order does not match the connected hand config"
+  },
+  {
+    "id": 298,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "interp_steps must be {0}..{1} ({2} = move directly from each waypoint to the next)"
+  },
+  {
+    "id": 299,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "interp_steps applies to waypoint recordings — a continuous recording carries its own timing"
+  },
+  {
+    "id": 300,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "step_period_s must be {0}..{1} seconds"
+  },
+  {
+    "id": 301,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "step_period_s applies to waypoint recordings — a continuous recording carries its own timing"
+  },
+  {
+    "id": 302,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "step_period_s paces stepped playback — set interp_steps too (1 = straight to each waypoint)"
+  },
+  {
+    "id": 303,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "max_settle_ms must be {0}..{1} (omit it to wait for every motor)"
+  },
+  {
+    "id": 304,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "max_settle_ms caps the wait at a waypoint — a continuous recording has none to wait at"
+  },
+  {
+    "id": 305,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "{0} · motor stepping @ ×{1}"
+  },
+  {
+    "id": 306,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "playing {0}: {1} motor waypoints, {2} commands at {3} ms each{4}"
+  },
+  {
+    "id": 307,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "max_current_ma must be 1..{0} mA"
+  },
+  {
+    "id": 308,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "motor current capped at {0} mA for the run"
+  },
+  {
+    "id": 309,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "max_current_ma must be a whole number of mA"
+  },
+  {
+    "id": 310,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "(was {0} mA)"
+  },
+  {
+    "id": 311,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "motor current ceiling back at {0} mA"
+  },
+  {
+    "id": 312,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "moved on before every motor settled at {0} waypoint(s) — the {1} ms cap, not a fault"
+  },
+  {
+    "id": 313,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "run-in: restoring the current ceiling failed"
+  },
+  {
+    "id": 314,
+    "file": "vendor/ui/orca_ui/hand/operations/player.py",
+    "text": "could not restore the {0} mA ceiling - check max current before the next run"
+  },
+  {
+    "id": 315,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "stop & save"
+  },
+  {
+    "id": 316,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "recording continuously at {0} Hz"
+  },
+  {
+    "id": 317,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "mode must be 'continuous', 'waypoints' or 'motor_waypoints'"
+  },
+  {
+    "id": 318,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "frequency must be 1..{0} Hz"
+  },
+  {
+    "id": 319,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "recording needs a joint-angle source: joint encoders, or motors with a completed calibration"
+  },
+  {
+    "id": 320,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "{0} waypoint(s) captured — pose the hand, then capture"
+  },
+  {
+    "id": 321,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "waypoint #{0} captured"
+  },
+  {
+    "id": 322,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "0 frames @ {0} Hz — stop & save when done"
+  },
+  {
+    "id": 323,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "nothing recorded — no frames captured"
+  },
+  {
+    "id": 324,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "motor-waypoint recording needs the motor bus"
+  },
+  {
+    "id": 325,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "trajectory {0} already exists"
+  },
+  {
+    "id": 326,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "torque disabled — pose the hand by hand"
+  },
+  {
+    "id": 327,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "Stop & save"
+  },
+  {
+    "id": 328,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "{0} frames · {1}s"
+  },
+  {
+    "id": 329,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "frame cap reached ({0}) — saving"
+  },
+  {
+    "id": 330,
+    "file": "vendor/ui/orca_ui/hand/operations/record.py",
+    "text": "recording on a hand without joint encoders needs a completed calibration (joint angles are estimated from motor positions)"
+  },
+  {
+    "id": 331,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "beyond the baseline — check the tendon for slip"
+  },
+  {
+    "id": 332,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "short — re-driving at a higher current"
+  },
+  {
+    "id": 333,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "reached on a re-drive"
+  },
+  {
+    "id": 334,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "still short after every re-drive — calibrated over a shortened range"
+  },
+  {
+    "id": 335,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "did not move — not re-driven"
+  },
+  {
+    "id": 336,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "short, and its control mode ignores the current cap"
+  },
+  {
+    "id": 337,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "short — re-drive disabled"
+  },
+  {
+    "id": 338,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "{0}: travel {1}° of {2}° — {3}"
+  },
+  {
+    "id": 339,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "mean current onto the hardstops, flex / extend (mA, change since the previous run):"
+  },
+  {
+    "id": 340,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "(attempt {0}, {1} mA)"
+  },
+  {
+    "id": 341,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "no motor bus — calibration needs motors"
+  },
+  {
+    "id": 342,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "travel snapshot saved as {0} — promote it to a baseline from the Setup tab"
+  },
+  {
+    "id": 343,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "calibration also kept as {0}"
+  },
+  {
+    "id": 344,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "joints must be a non-empty list of joint names, or null for a full calibration"
+  },
+  {
+    "id": 345,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "Hold {0} on the {1} end stop, then record"
+  },
+  {
+    "id": 346,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "encoder anchor recorded: {0} (count {1} at {2}°)"
+  },
+  {
+    "id": 347,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "calibration copy not kept: {0}"
+  },
+  {
+    "id": 348,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "did not track the sweep"
+  },
+  {
+    "id": 349,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "encoder client attached for the anchor pass"
+  },
+  {
+    "id": 350,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "encoder DEAD on {0}: {1}. Check its wiring at the connector board; the joint stays open-loop until the encoder reads."
+  },
+  {
+    "id": 351,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "encoder anchor not captured for {0}: {1} — it keeps its previous anchor"
+  },
+  {
+    "id": 352,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "wrist already calibrated (motor limits and encoder anchor) — skipping its steps; force wrist to re-run"
+  },
+  {
+    "id": 353,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "joint calibrated: {0} (ratio {1})"
+  },
+  {
+    "id": 354,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "ratio: motor radians per joint degree — the motor travel between the two hardstops found, divided by the joint's range of motion"
+  },
+  {
+    "id": 355,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "travel: motor-shaft travel between the hardstops in degrees, against the hand's joint_motor_travel baseline; mA: the current the joint was driven onto its hardstops with"
+  },
+  {
+    "id": 356,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "calibration aborted — completed steps are persisted"
+  },
+  {
+    "id": 357,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "outside the margin"
+  },
+  {
+    "id": 358,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "{0}: turned {1}° past its {2}° limit without meeting a stop — the belt is poorly set (slipping); driving again at {3}% output (attempt {4})"
+  },
+  {
+    "id": 359,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "{0}: no hardstop within {1}° — given up, limit not recorded. The belt or tendon is slack or broken: tension it and calibrate again"
+  },
+  {
+    "id": 360,
+    "file": "vendor/ui/orca_ui/hand/operations/calibrate.py",
+    "text": "{0}: never settled on a hardstop — given up, limit not recorded"
+  },
+  {
+    "id": 361,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "Renumber module {0} ({1}) to module {2} ({3})?"
+  },
+  {
+    "id": 362,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "this hand model has no tactile fingertips"
+  },
+  {
+    "id": 363,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "unknown mode {0} (detect | number)"
+  },
+  {
+    "id": 364,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "finger must be one of {0}"
+  },
+  {
+    "id": 365,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "current_module must be 0..{0}"
+  },
+  {
+    "id": 366,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "It is a {0}, which the {1} doesn't take."
+  },
+  {
+    "id": 367,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "Power-cycle the hand, then continue."
+  },
+  {
+    "id": 368,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "verified: the fingertip that was module {0} is now module {1}"
+  },
+  {
+    "id": 369,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "taking the sensor port into maintenance"
+  },
+  {
+    "id": 370,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "not written: {0}"
+  },
+  {
+    "id": 371,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "no fingertip answers at module {0}"
+  },
+  {
+    "id": 372,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "the fingertip is already module {0} — nothing to do"
+  },
+  {
+    "id": 373,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "module {0} is taken; move that fingertip to the spare first"
+  },
+  {
+    "id": 374,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "this connector-board firmware renumbers only a lone fingertip; update it, or unplug the others"
+  },
+  {
+    "id": 375,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "cancelled — the fingertip was not changed"
+  },
+  {
+    "id": 376,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "asking which fingertips answer"
+  },
+  {
+    "id": 377,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "scan: {0}, module(s) {1}"
+  },
+  {
+    "id": 378,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "fingertip acknowledged module {0}; it applies after a power cycle"
+  },
+  {
+    "id": 379,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "the fingertip sent no confirmation; the check after the power cycle shows whether module {0} took"
+  },
+  {
+    "id": 380,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "looking for the fingertip at its new number"
+  },
+  {
+    "id": 381,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "after the power cycle the fingertips answer as {0}, so module {1} did not become {2}"
+  },
+  {
+    "id": 382,
+    "file": "vendor/ui/orca_ui/hand/operations/fingertips.py",
+    "text": "several fingertips are connected; pick the one to renumber"
+  },
+  {
+    "id": 383,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "stopped while connecting"
+  },
+  {
+    "id": 384,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "maintenance connect failed: {0}"
+  },
+  {
+    "id": 385,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "maintenance hand disconnect failed"
+  },
+  {
+    "id": 386,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "the installed orca_core cannot reboot a held motor"
+  },
+  {
+    "id": 387,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "recording the hold tension failed"
+  },
+  {
+    "id": 388,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "reading the tension progress failed"
+  },
+  {
+    "id": 389,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "reading the last tension record failed"
+  },
+  {
+    "id": 390,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "no tactile sensor port found — is the hand plugged in and powered?"
+  },
+  {
+    "id": 391,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "tactile link close failed"
+  },
+  {
+    "id": 392,
+    "file": "vendor/ui/orca_ui/hand/operations/hand_ops.py",
+    "text": "could not open the tactile sensor port: {0}"
+  },
+  {
+    "id": 393,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "{0} has no kind"
+  },
+  {
+    "id": 394,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "unknown operation: {0} (available: {1})"
+  },
+  {
+    "id": 395,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "stopped (e-stop)"
+  },
+  {
+    "id": 396,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "operation is not awaiting input"
+  },
+  {
+    "id": 397,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "operation {0} is already running"
+  },
+  {
+    "id": 398,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "operation %s failed"
+  },
+  {
+    "id": 399,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "no operation running"
+  },
+  {
+    "id": 400,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "handle_input hook failed"
+  },
+  {
+    "id": 401,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "request_stop hook failed"
+  },
+  {
+    "id": 402,
+    "file": "vendor/ui/orca_ui/hand/operations/manager.py",
+    "text": "release_control failed"
+  },
+  {
+    "id": 403,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "Motors holding — tension the spools, then release"
+  },
+  {
+    "id": 404,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "offset_deg must be between {0} and {1}°"
+  },
+  {
+    "id": 405,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "offset_deg must be a number of degrees"
+  },
+  {
+    "id": 406,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "pre-conditioning tendons"
+  },
+  {
+    "id": 407,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "winding pass {0}/{1}"
+  },
+  {
+    "id": 408,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "releasing wind-in current"
+  },
+  {
+    "id": 409,
+    "file": "vendor/ui/orca_ui/hand/operations/tension.py",
+    "text": "motors holding — tension the spools"
+  },
+  {
+    "id": 410,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "uv run --project {0}"
+  },
+  {
+    "id": 411,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "orca_teleop checkout not found (set --teleop-dir)"
+  },
+  {
+    "id": 412,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "no pyproject.toml in {0}"
+  },
+  {
+    "id": 413,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "uv not on PATH"
+  },
+  {
+    "id": 414,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "camera probe produced no JSON"
+  },
+  {
+    "id": 415,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "teleop child %s survived SIGKILL grace"
+  },
+  {
+    "id": 416,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "teleop runner unavailable — {0}"
+  },
+  {
+    "id": 417,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "spawning teleop child: %s"
+  },
+  {
+    "id": 418,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "camera probe timed out"
+  },
+  {
+    "id": 419,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "camera probe failed:"
+  },
+  {
+    "id": 420,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "teleop child already running"
+  },
+  {
+    "id": 421,
+    "file": "vendor/ui/orca_ui/hand/teleop/runner.py",
+    "text": "teleop child log pump ended"
+  },
+  {
+    "id": 422,
+    "file": "vendor/ui/orca_ui/hand/teleop/protocol.py",
+    "text": "bad or missing token"
+  },
+  {
+    "id": 423,
+    "file": "vendor/ui/orca_ui/hand/teleop/protocol.py",
+    "text": "protocol mismatch (ui={0}, child={1})"
+  },
+  {
+    "id": 424,
+    "file": "vendor/ui/orca_ui/hand/teleop/protocol.py",
+    "text": "unknown source {0}"
+  },
+  {
+    "id": 425,
+    "file": "vendor/ui/orca_ui/hand/teleop/protocol.py",
+    "text": "hand side mismatch (ui={0}, child={1})"
+  },
+  {
+    "id": 426,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "desk view"
+  },
+  {
+    "id": 427,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "session {0} starting (source={1}, mode={2})"
+  },
+  {
+    "id": 428,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "child connected (source={0}) — preview"
+  },
+  {
+    "id": 429,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop child link lost"
+  },
+  {
+    "id": 430,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "engaged (ramp {0}s)"
+  },
+  {
+    "id": 431,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "disengaged ({0}) — holding last pose"
+  },
+  {
+    "id": 432,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "waveform generator — no hardware needed"
+  },
+  {
+    "id": 433,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "needs the Tracking Streamer visionOS app"
+  },
+  {
+    "id": 434,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "cannot scan cameras while a teleop session is active"
+  },
+  {
+    "id": 435,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "camera scan:"
+  },
+  {
+    "id": 436,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "unknown teleop source {0} (expected one of {1})"
+  },
+  {
+    "id": 437,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "unknown mode {0}"
+  },
+  {
+    "id": 438,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "session stopped (e-stop)"
+  },
+  {
+    "id": 439,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "session stopped"
+  },
+  {
+    "id": 440,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "note: child model {0} != ui model {1}"
+  },
+  {
+    "id": 441,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "no recognized config keys"
+  },
+  {
+    "id": 442,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "dropping unknown joints from child: {0}"
+  },
+  {
+    "id": 443,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "camera name lookup failed"
+  },
+  {
+    "id": 444,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "none found"
+  },
+  {
+    "id": 445,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop session already active — stop it first"
+  },
+  {
+    "id": 446,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop estop failed"
+  },
+  {
+    "id": 447,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "no session awaiting a child (or one is already connected)"
+  },
+  {
+    "id": 448,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop child source %r != session source %r"
+  },
+  {
+    "id": 449,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop is not in preview (state: {0})"
+  },
+  {
+    "id": 450,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "no current pose to ramp from — encoders/estimate unavailable"
+  },
+  {
+    "id": 451,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop release_control failed"
+  },
+  {
+    "id": 452,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop forward rejected: %s"
+  },
+  {
+    "id": 453,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop child exited (code {0})"
+  },
+  {
+    "id": 454,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "timed out waiting for the teleop child to connect"
+  },
+  {
+    "id": 455,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "hand unavailable / torque off"
+  },
+  {
+    "id": 456,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "tracking lost for {0}s"
+  },
+  {
+    "id": 457,
+    "file": "vendor/ui/orca_ui/hand/teleop/manager.py",
+    "text": "teleop watchdog tick failed"
+  }
+]

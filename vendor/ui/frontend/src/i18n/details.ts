@@ -1,0 +1,13 @@
+import {localize} from './localize'
+const keys:Record<string,string>={time:'时间',event:'事件',data:'详情',path:'路径',status:'状态码',reason:'原因',requested_at:'请求时间',playback_stopped:'已停止回放数',teleop_stopped:'已停止遥操作',operation_stopped:'已停止维护任务',torque_disabled:'已确认舵机卸力',task_stopped:'已停止任务',camera_stopped:'摄像头已退出',calibration:'校准来源',versions:'软件版本',ui:'操作界面',core:'核心控制库',teleop:'遥操作',model:'模型',modified:'最后修改时间',complete:'校准是否完整',changed:'数据是否变化',motor_count:'舵机数量',fingerprint:'文件指纹',mock:'是否模拟设备',kind:'任务类型',params:'参数',id:'编号',state:'状态',error:'错误',result:'结果',started_at:'开始时间',ended_at:'结束时间',finished_at:'结束时间',current_ceiling_ma:'电流上限（mA）',config:'运行配置',duration_s:'时长（秒）',motor_id:'舵机编号',span:'运动幅度',joints:'关节',fingers:'手指',hardware_version:'硬件版本',mode:'模式',force_wrist:'是否重新校准手腕',max_current_ma:'电流上限（mA）',saved:'是否已保存',partial_or_failed:'是否部分完成或失败',updated_joints:'更新的关节',before:'修改前',after:'修改后',files:'文件',file:'文件',backup_id:'备份编号',saved_at:'保存时间',source:'来源',confirmed:'是否确认',success:'是否成功',message:'说明',details:'详情',task_id:'任务编号',port:'串口',returncode:'退出代码',stopped:'是否停止',ramping:'是否平滑过渡',maximum:'上限',calibration_saved:'校准是否保存',config_fingerprint:'配置文件指纹',start:'开始',end:'结束',stop_report:'停止核对结果',current_ma:'电流（mA）',serial:'序列号',temperature:'温度',attempts:'尝试次数'}
+Object.assign(keys,{"angles": "关节角度", "awaiting": "等待输入", "blocked": "是否被阻止", "body": "请求内容", "can_back": "是否允许返回", "clicks": "建议棘轮齿数", "currents": "各舵机电流", "detail": "说明", "direction": "方向", "extra": "补充数据", "failed_ids": "失败的舵机编号", "fault": "故障", "fault_details": "故障详情", "last_torque_off": "最近一次卸力核对", "live": "当前读数", "max_temp_c": "温度停止阈值（°C）", "minus_deg": "反向行程（°）", "minus_sense": "反向动作", "options": "可选操作", "phase": "当前阶段", "plus_deg": "正向行程（°）", "plus_sense": "正向动作", "progress": "完成比例", "prompt": "当前提示", "ref_deg": "参考行程（°）", "results": "各关节结果", "run_id": "任务运行编号", "safety": "保护状态", "settings": "本次设置", "shutdown_temps": "故障时温度读数", "step": "当前步骤", "temps": "各舵机温度", "total_deg": "总行程（°）", "wrist_calibrated": "手腕是否已校准"})
+function readable(v:unknown,key=''):unknown{
+ if(v===null||v===undefined)return '无数据'
+ if(typeof v==='boolean')return v?'是':'否'
+ if(typeof v==='number'&&['time','modified','requested_at','started_at','ended_at','finished_at','saved_at'].includes(key)&&v>1000000000)return new Date(v*1000).toLocaleString('zh-CN')
+ if(typeof v==='string')return localize(v)
+ if(Array.isArray(v))return v.map(x=>readable(x))
+ if(typeof v==='object')return Object.fromEntries(Object.entries(v).map(([k,x])=>[keys[k]??localize(k),readable(x,k)]))
+ return v
+}
+export function formatDetails(v:unknown):string{return JSON.stringify(readable(v),null,2)}

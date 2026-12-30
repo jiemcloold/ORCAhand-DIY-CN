@@ -1,0 +1,1842 @@
+[
+  {
+    "id": 0,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "{0}//{1}/ws?token={2}"
+  },
+  {
+    "id": 1,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "{0} joint sensor unhealthy ({1}) — measured stream"
+  },
+  {
+    "id": 2,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "{0} joint sensor reads clean again — measured tracking restored"
+  },
+  {
+    "id": 3,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "motor {0}{1}"
+  },
+  {
+    "id": 4,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "{0} is not following its command — off by"
+  },
+  {
+    "id": 5,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "{0} is following its command again"
+  },
+  {
+    "id": 6,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "state → {0}{1}"
+  },
+  {
+    "id": 7,
+    "file": "vendor/ui/frontend/src/api/streamClient.ts",
+    "text": "hand → {0}"
+  },
+  {
+    "id": 8,
+    "file": "vendor/ui/frontend/src/components/BootHero.tsx",
+    "text": "hw {0} ·"
+  },
+  {
+    "id": 9,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyComparison.tsx",
+    "text": "Assembly photo {0} for {1}"
+  },
+  {
+    "id": 10,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "p45:finger:{0}"
+  },
+  {
+    "id": 11,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "{0}:tendon:"
+  },
+  {
+    "id": 12,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "{0}/title"
+  },
+  {
+    "id": 13,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "{0}/instruction/{1}"
+  },
+  {
+    "id": 14,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "glossary/{0}/term"
+  },
+  {
+    "id": 15,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "glossary/{0}/definition"
+  },
+  {
+    "id": 16,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "Chapters · {0}"
+  },
+  {
+    "id": 17,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "STEP {0} / {1}"
+  },
+  {
+    "id": 18,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "equipment/assembly/{0}"
+  },
+  {
+    "id": 19,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "Tool {0}"
+  },
+  {
+    "id": 20,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "equipment/setup/{0}"
+  },
+  {
+    "id": 21,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "{0}/note"
+  },
+  {
+    "id": 22,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "Instruction {0}"
+  },
+  {
+    "id": 23,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "{0}:tendon:{1}"
+  },
+  {
+    "id": 24,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "{0}/check/{1}"
+  },
+  {
+    "id": 25,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "Checklist item {0}"
+  },
+  {
+    "id": 26,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "Enlarge image {0}"
+  },
+  {
+    "id": 27,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "Enlarge detail {0}"
+  },
+  {
+    "id": 28,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "min(100%, {0}px)"
+  },
+  {
+    "id": 29,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyGuide.tsx",
+    "text": "caption/{0}"
+  },
+  {
+    "id": 30,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyNavigation.tsx",
+    "text": "Open {0} assembly"
+  },
+  {
+    "id": 31,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyNavigation.tsx",
+    "text": "url(#{0})"
+  },
+  {
+    "id": 32,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyNavigation.tsx",
+    "text": "chapter-{0}"
+  },
+  {
+    "id": 33,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyVisualSlot.tsx",
+    "text": "{0}-panel"
+  },
+  {
+    "id": 34,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyVisualSlot.tsx",
+    "text": "Enlarge {0} {1}"
+  },
+  {
+    "id": 35,
+    "file": "vendor/ui/frontend/src/components/assembly/AssemblyVisualSlot.tsx",
+    "text": "Enlarged {0}"
+  },
+  {
+    "id": 36,
+    "file": "vendor/ui/frontend/src/components/assembly/BoardIdentification.tsx",
+    "text": "HIVE board: {0} highlighted"
+  },
+  {
+    "id": 37,
+    "file": "vendor/ui/frontend/src/components/assembly/BoardIdentification.tsx",
+    "text": "Locate {0}"
+  },
+  {
+    "id": 38,
+    "file": "vendor/ui/frontend/src/components/assembly/CadDetail.tsx",
+    "text": "{0}-{1}-dynamixel"
+  },
+  {
+    "id": 39,
+    "file": "vendor/ui/frontend/src/components/assembly/CadFingerMovement.tsx",
+    "text": "{0} DP"
+  },
+  {
+    "id": 40,
+    "file": "vendor/ui/frontend/src/components/assembly/CadFingerMovement.tsx",
+    "text": "{0} PP"
+  },
+  {
+    "id": 41,
+    "file": "vendor/ui/frontend/src/components/assembly/CadFingerMovement.tsx",
+    "text": "{0} AP"
+  },
+  {
+    "id": 42,
+    "file": "vendor/ui/frontend/src/components/assembly/CadFingerMovement.tsx",
+    "text": "Index {0}"
+  },
+  {
+    "id": 43,
+    "file": "vendor/ui/frontend/src/components/assembly/CloveHitchLesson.tsx",
+    "text": "Clove hitch, stage {0}: {1}"
+  },
+  {
+    "id": 44,
+    "file": "vendor/ui/frontend/src/components/assembly/CloveHitchLesson.tsx",
+    "text": "Clove hitch stage {0}"
+  },
+  {
+    "id": 45,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "{0} / 32 tendons checked"
+  },
+  {
+    "id": 46,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "{0} / 16 {1} checked"
+  },
+  {
+    "id": 47,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "· Motor {0}"
+  },
+  {
+    "id": 48,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "The base should move toward the {0}."
+  },
+  {
+    "id": 49,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "{0}: the bottom tendon is anchored with its tail tucked in, it winds on the spool, and the opposite tendon is kept free for the top spool."
+  },
+  {
+    "id": 50,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "{0}: both spools are fitted and turning motor {1} gently by hand moves only this joint in both directions."
+  },
+  {
+    "id": 51,
+    "file": "vendor/ui/frontend/src/components/assembly/DriveExplorer.tsx",
+    "text": "Both {0} tendons move this joint correctly and freely."
+  },
+  {
+    "id": 52,
+    "file": "vendor/ui/frontend/src/components/assembly/FingerMotion.tsx",
+    "text": "{0} {1} demonstration"
+  },
+  {
+    "id": 53,
+    "file": "vendor/ui/frontend/src/components/assembly/FingerMotion.tsx",
+    "text": "{0} end leaving the PP"
+  },
+  {
+    "id": 54,
+    "file": "vendor/ui/frontend/src/components/assembly/FingerMotion.tsx",
+    "text": "{0} tendon highlighted on the assembled PP"
+  },
+  {
+    "id": 55,
+    "file": "vendor/ui/frontend/src/components/assembly/FingerOutlets.tsx",
+    "text": "{0} AP outlet for {1}"
+  },
+  {
+    "id": 56,
+    "file": "vendor/ui/frontend/src/components/assembly/FingerPreparation.tsx",
+    "text": "base-{0}-dynamixel"
+  },
+  {
+    "id": 57,
+    "file": "vendor/ui/frontend/src/components/assembly/FlashingWalkthrough.tsx",
+    "text": "Enlarge {0}"
+  },
+  {
+    "id": 58,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideBackgroundEditor.tsx",
+    "text": "{0},.assembly-main,.assembly-sidebar,.assembly-hand-navigation,.assembly-contents-scroll,.assembly-header,section,figure,.assembly-image-frame,.assembly-note,.assembly-supplies,.assembly-tool-overview,.assembly-check,.assembly-app"
+  },
+  {
+    "id": 59,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideBackgroundEditor.tsx",
+    "text": "tag-{0}"
+  },
+  {
+    "id": 60,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideBackgroundEditor.tsx",
+    "text": "Editing: {0}"
+  },
+  {
+    "id": 61,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideBackgroundEditor.tsx",
+    "text": "Use {0} background"
+  },
+  {
+    "id": 62,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideBackgroundEditor.tsx",
+    "text": "Use saved {0}"
+  },
+  {
+    "id": 63,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideColorWheel.tsx",
+    "text": "{0}; left and right change hue, up and down change saturation"
+  },
+  {
+    "id": 64,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideEditing.tsx",
+    "text": "{0}px"
+  },
+  {
+    "id": 65,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideEditing.tsx",
+    "text": "Edit {0}"
+  },
+  {
+    "id": 66,
+    "file": "vendor/ui/frontend/src/components/assembly/GuideEditing.tsx",
+    "text": "Restore {0}"
+  },
+  {
+    "id": 67,
+    "file": "vendor/ui/frontend/src/components/assembly/HandLabels.tsx",
+    "text": "anatomy-{0}-tab"
+  },
+  {
+    "id": 68,
+    "file": "vendor/ui/frontend/src/components/assembly/HandModel.tsx",
+    "text": "{0} {1} hand, {2} view; {3}"
+  },
+  {
+    "id": 69,
+    "file": "vendor/ui/frontend/src/components/assembly/HandModel.tsx",
+    "text": "{0} highlighted"
+  },
+  {
+    "id": 70,
+    "file": "vendor/ui/frontend/src/components/assembly/KnotLesson.tsx",
+    "text": "Ashley stopper, stage {0}: {1}"
+  },
+  {
+    "id": 71,
+    "file": "vendor/ui/frontend/src/components/assembly/KnotLesson.tsx",
+    "text": "Knot stage {0}"
+  },
+  {
+    "id": 72,
+    "file": "vendor/ui/frontend/src/components/assembly/MotorChain.tsx",
+    "text": "{0} Wait for “Configured motor → ID={1}”, then label it {2} before adding the next motor."
+  },
+  {
+    "id": 73,
+    "file": "vendor/ui/frontend/src/components/assembly/MotorChain.tsx",
+    "text": "Column complete. Link motor {0} to motor {1} at the bottom using {2}. Keep the cable clear of the motor seats."
+  },
+  {
+    "id": 74,
+    "file": "vendor/ui/frontend/src/components/assembly/MotorChain.tsx",
+    "text": "{0} of 4 in this column. {1}"
+  },
+  {
+    "id": 75,
+    "file": "vendor/ui/frontend/src/components/assembly/MotorCheck.tsx",
+    "text": "{0} movement"
+  },
+  {
+    "id": 76,
+    "file": "vendor/ui/frontend/src/components/assembly/MotorCheck.tsx",
+    "text": "only the {0} joint is driven, and both tendons run freely."
+  },
+  {
+    "id": 77,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "orca-{0}-bom.csv"
+  },
+  {
+    "id": 78,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "{0} {1} hand assembly"
+  },
+  {
+    "id": 79,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "{0} standard components"
+  },
+  {
+    "id": 80,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "part/{0}"
+  },
+  {
+    "id": 81,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "supply/{0}"
+  },
+  {
+    "id": 82,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "Quantity: {0}"
+  },
+  {
+    "id": 83,
+    "file": "vendor/ui/frontend/src/components/assembly/PartsExplorer.tsx",
+    "text": "explorer/{0}/label"
+  },
+  {
+    "id": 84,
+    "file": "vendor/ui/frontend/src/components/assembly/StepMedia.tsx",
+    "text": "{0}-{1}-tab"
+  },
+  {
+    "id": 85,
+    "file": "vendor/ui/frontend/src/components/assembly/StepMedia.tsx",
+    "text": "{0}-guide"
+  },
+  {
+    "id": 86,
+    "file": "vendor/ui/frontend/src/components/assembly/StepMedia.tsx",
+    "text": "{0}-video"
+  },
+  {
+    "id": 87,
+    "file": "vendor/ui/frontend/src/components/assembly/StepSupplies.tsx",
+    "text": "{0}/part/{1}"
+  },
+  {
+    "id": 88,
+    "file": "vendor/ui/frontend/src/components/assembly/StepSupplies.tsx",
+    "text": "Part {0}"
+  },
+  {
+    "id": 89,
+    "file": "vendor/ui/frontend/src/components/assembly/StepSupplies.tsx",
+    "text": "{0}/tool/{1}"
+  },
+  {
+    "id": 90,
+    "file": "vendor/ui/frontend/src/components/assembly/TendonPreparation.tsx",
+    "text": "{0}-ashley"
+  },
+  {
+    "id": 91,
+    "file": "vendor/ui/frontend/src/components/assembly/TendonPreparation.tsx",
+    "text": "{0}-single"
+  },
+  {
+    "id": 92,
+    "file": "vendor/ui/frontend/src/components/assembly/TendonPreparation.tsx",
+    "text": "{0}-tendon"
+  },
+  {
+    "id": 93,
+    "file": "vendor/ui/frontend/src/components/assembly/TendonPreparation.tsx",
+    "text": "One Ashley stopper plus {0} single knots on top"
+  },
+  {
+    "id": 94,
+    "file": "vendor/ui/frontend/src/components/assembly/TendonRouting.tsx",
+    "text": "{0}: follow the highlighted tendon into its channel"
+  },
+  {
+    "id": 95,
+    "file": "vendor/ui/frontend/src/components/assembly/ThumbPpThreading.tsx",
+    "text": "{0} {1} thumb PP without its skin"
+  },
+  {
+    "id": 96,
+    "file": "vendor/ui/frontend/src/components/assembly/ThumbPpThreading.tsx",
+    "text": "{0}. {1} Simplified sequence diagram, not a measured channel route."
+  },
+  {
+    "id": 97,
+    "file": "vendor/ui/frontend/src/components/assembly/TouchScrewGuide.tsx",
+    "text": "touch-{0}-dynamixel"
+  },
+  {
+    "id": 98,
+    "file": "vendor/ui/frontend/src/components/assembly/TouchScrewGuide.tsx",
+    "text": "{0} sensor with four color-coded screw locations"
+  },
+  {
+    "id": 99,
+    "file": "vendor/ui/frontend/src/components/assembly/WristOutletView.tsx",
+    "text": "translateY({0}px)"
+  },
+  {
+    "id": 100,
+    "file": "vendor/ui/frontend/src/components/assembly/WristRouting.tsx",
+    "text": "Route {0}: tendon {1}, {2}"
+  },
+  {
+    "id": 101,
+    "file": "vendor/ui/frontend/src/components/assembly/assemblyParts.ts",
+    "text": "+ {0} optional"
+  },
+  {
+    "id": 102,
+    "file": "vendor/ui/frontend/src/components/assembly/assemblyParts.ts",
+    "text": "M1.4 × {0} cheese-head screw"
+  },
+  {
+    "id": 103,
+    "file": "vendor/ui/frontend/src/components/assembly/assemblyParts.ts",
+    "text": "{0} required in {1} by the Touch instructions; {2} already represented in this CAD. Board screws are self-tapping. The initial kit list and CAD differ; see Touch kit review notes."
+  },
+  {
+    "id": 104,
+    "file": "vendor/ui/frontend/src/components/assembly/assemblyScene.ts",
+    "text": "Pin · 2 × {0}"
+  },
+  {
+    "id": 105,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "2 PP bearings · {0}"
+  },
+  {
+    "id": 106,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "2 AP bearings · {0}"
+  },
+  {
+    "id": 107,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "6 PP + 6 AP bearings · {0}"
+  },
+  {
+    "id": 108,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Example screen · select {0} hand for this build"
+  },
+  {
+    "id": 109,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Disconnect the hand in ORCA UI and close other programs using its serial port. With the HIVE board OFF and the motors disconnected, attach the lead to the board’s {0}. Connect the 12 V supply and a USB-C data cable to the computer, then switch the board ON. The board must already have its firmware installed."
+  },
+  {
+    "id": 110,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Open a terminal in your orca_core checkout with uv installed and run the command below for this Base {0} hand and {1} motors. Select the HIVE board’s serial port if prompted. The script assigns IDs and the communication baud rate; the guide’s selectors do not change a connected hand."
+  },
+  {
+    "id": 111,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Build the four columns in order: 17–14, 13–10, 9–6 and 5–2. Link 14 → 13 at the palm-side bottoms, 10 → 9 across the top to the back, and 6 → 5 at the back-side bottoms. {0} Keep every cable clear of the motor seats."
+  },
+  {
+    "id": 112,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "After all sixteen finger motors have been configured, link motor 2 to the wrist motor using {0}. Wait for the wrist to be configured as ID 1 and for “All motors configured”. Switch board power OFF, then continue to the cable-cover fitting step."
+  },
+  {
+    "id": 113,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Fit the two M3 nuts in the fan-mounting pockets shown. Route {0} through the upper cable slot. Fit both fans and pass their leads through the lower slot.{1}"
+  },
+  {
+    "id": 114,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Keep board power off. Connect the two fan cables to the side connectors and the motor cable to the {0} output."
+  },
+  {
+    "id": 115,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Run the flash command below for this {0} {1} hand. Review the identity it prints; set the correct serial in oh_board/hand.yaml if needed."
+  },
+  {
+    "id": 116,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Power the HIVE board with 12 V and connect to its {0} motor output."
+  },
+  {
+    "id": 117,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "uv run python scripts/configure_motor_chain.py orca_core/models/v2/orcahand{0}-{1}/config.yaml --motor-type {2}"
+  },
+  {
+    "id": 118,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "cd oh_board ./flash.sh --side {0} --config {1}"
+  },
+  {
+    "id": 119,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "cd orca_firmware/connector_board ./flash.sh --{0}"
+  },
+  {
+    "id": 120,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Both anchors have one Ashley stopper and {0} over it; the knots are seated and the tails tucked in."
+  },
+  {
+    "id": 121,
+    "file": "vendor/ui/frontend/src/components/assembly/buildContent.ts",
+    "text": "Prepare the {0} connector board"
+  },
+  {
+    "id": 122,
+    "file": "vendor/ui/frontend/src/components/assembly/cadApAnchorPreparation.ts",
+    "text": "Ashley stopper + {0} single {1}"
+  },
+  {
+    "id": 123,
+    "file": "vendor/ui/frontend/src/components/assembly/cadIllustrations.ts",
+    "text": "panel-021-{0}"
+  },
+  {
+    "id": 124,
+    "file": "vendor/ui/frontend/src/components/assembly/cadIllustrations.ts",
+    "text": "route-{0}-{1}"
+  },
+  {
+    "id": 125,
+    "file": "vendor/ui/frontend/src/components/assembly/cadJointPreparation.ts",
+    "text": "Expected two PP 2 × 6 pins, found {0}"
+  },
+  {
+    "id": 126,
+    "file": "vendor/ui/frontend/src/components/assembly/cadThumbFinishing.ts",
+    "text": "Guide pin {0} · 2 × 30"
+  },
+  {
+    "id": 127,
+    "file": "vendor/ui/frontend/src/components/assembly/cadThumbFinishing.ts",
+    "text": "Joint bearing {0}"
+  },
+  {
+    "id": 128,
+    "file": "vendor/ui/frontend/src/components/assembly/cadThumbFinishing.ts",
+    "text": "TP bearing {0}"
+  },
+  {
+    "id": 129,
+    "file": "vendor/ui/frontend/src/components/assembly/cadWristCrossing.ts",
+    "text": "Tendon {0}"
+  },
+  {
+    "id": 130,
+    "file": "vendor/ui/frontend/src/components/assembly/cadWristPreparation.ts",
+    "text": "M4 nut {0} · from inside"
+  },
+  {
+    "id": 131,
+    "file": "vendor/ui/frontend/src/components/assembly/cadWristPreparation.ts",
+    "text": "Square nut {0} · insert from inside"
+  },
+  {
+    "id": 132,
+    "file": "vendor/ui/frontend/src/components/assembly/cadWristPreparation.ts",
+    "text": "M3 nut pocket {0}"
+  },
+  {
+    "id": 133,
+    "file": "vendor/ui/frontend/src/components/assembly/cadWristPreparation.ts",
+    "text": "Fan fixing {0}"
+  },
+  {
+    "id": 134,
+    "file": "vendor/ui/frontend/src/components/assembly/conduitPaths.ts",
+    "text": "AP-{0}"
+  },
+  {
+    "id": 135,
+    "file": "vendor/ui/frontend/src/components/assembly/fingerMovements.ts",
+    "text": "{0}: all six tendons move the correct joint freely, in both directions."
+  },
+  {
+    "id": 136,
+    "file": "vendor/ui/frontend/src/components/assembly/illustratedJointRange.ts",
+    "text": "Missing illustrated joint range: {0}/{1}"
+  },
+  {
+    "id": 137,
+    "file": "vendor/ui/frontend/src/components/assembly/illustratedJointRange.ts",
+    "text": "Invalid bearing axis: {0}/{1}"
+  },
+  {
+    "id": 138,
+    "file": "vendor/ui/frontend/src/components/assembly/jointTestControl.ts",
+    "text": "orcahand{0}-{1}"
+  },
+  {
+    "id": 139,
+    "file": "vendor/ui/frontend/src/components/assembly/jointTestControl.ts",
+    "text": "Wait until {0} releases control."
+  },
+  {
+    "id": 140,
+    "file": "vendor/ui/frontend/src/components/assembly/media.ts",
+    "text": "{0}{1}?alt=media"
+  },
+  {
+    "id": 141,
+    "file": "vendor/ui/frontend/src/components/assembly/media.ts",
+    "text": "HTTP {0}"
+  },
+  {
+    "id": 142,
+    "file": "vendor/ui/frontend/src/components/assembly/motorCheckScene.ts",
+    "text": "Missing pivot for {0}"
+  },
+  {
+    "id": 143,
+    "file": "vendor/ui/frontend/src/components/assembly/progress.ts",
+    "text": "p45:movement:{0}"
+  },
+  {
+    "id": 144,
+    "file": "vendor/ui/frontend/src/components/assembly/renderUpkeepFigure.ts",
+    "text": "{0} {1}px system-ui, sans-serif"
+  },
+  {
+    "id": 145,
+    "file": "vendor/ui/frontend/src/components/assembly/routingDiagrams.ts",
+    "text": "{0}/route-{1}-entry"
+  },
+  {
+    "id": 146,
+    "file": "vendor/ui/frontend/src/components/assembly/routingDiagrams.ts",
+    "text": "{0}/route-{1}-exit"
+  },
+  {
+    "id": 147,
+    "file": "vendor/ui/frontend/src/components/assembly/routingDiagrams.ts",
+    "text": "{0} thumb. Keep the six existing tendons in this order. The two TP anchor ends are additional; the completed thumb has eight ends."
+  },
+  {
+    "id": 148,
+    "file": "vendor/ui/frontend/src/components/assembly/routingDiagrams.ts",
+    "text": "{0} hand, dorsum at the top and palm at the bottom. Repeat this six-channel order for index, middle, ring and pinky."
+  },
+  {
+    "id": 149,
+    "file": "vendor/ui/frontend/src/components/assembly/touchScrewScene.ts",
+    "text": "{0} {1} screw {2}"
+  },
+  {
+    "id": 150,
+    "file": "vendor/ui/frontend/src/components/assembly/upkeepScene.ts",
+    "text": "Motor {0}"
+  },
+  {
+    "id": 151,
+    "file": "vendor/ui/frontend/src/components/common/ChangelogDialog.tsx",
+    "text": "running {0}"
+  },
+  {
+    "id": 152,
+    "file": "vendor/ui/frontend/src/components/common/ErrorBoundary.tsx",
+    "text": "{0} hit an error"
+  },
+  {
+    "id": 153,
+    "file": "vendor/ui/frontend/src/components/common/FaultPopup.tsx",
+    "text": "Reboot motor {0}"
+  },
+  {
+    "id": 154,
+    "file": "vendor/ui/frontend/src/components/common/LinkActions.tsx",
+    "text": "looking for {0} now"
+  },
+  {
+    "id": 155,
+    "file": "vendor/ui/frontend/src/components/common/LinkActions.tsx",
+    "text": "probe again for {0} — the backend stopped"
+  },
+  {
+    "id": 156,
+    "file": "vendor/ui/frontend/src/components/common/LinkActions.tsx",
+    "text": "rescanning for {0}…"
+  },
+  {
+    "id": 157,
+    "file": "vendor/ui/frontend/src/components/common/LinkActions.tsx",
+    "text": "rescan for missing {0}"
+  },
+  {
+    "id": 158,
+    "file": "vendor/ui/frontend/src/components/common/Markdown.tsx",
+    "text": "md {0}"
+  },
+  {
+    "id": 159,
+    "file": "vendor/ui/frontend/src/components/common/StatusDot.tsx",
+    "text": "diagnose {0}"
+  },
+  {
+    "id": 160,
+    "file": "vendor/ui/frontend/src/components/encoders/EncoderPanel.tsx",
+    "text": "diagnose {0} joint sensor"
+  },
+  {
+    "id": 161,
+    "file": "vendor/ui/frontend/src/components/encoders/EncoderPanel.tsx",
+    "text": "{0}: {1} — click for details"
+  },
+  {
+    "id": 162,
+    "file": "vendor/ui/frontend/src/components/header/BoardPicker.tsx",
+    "text": "— S/N {0}, board {1}"
+  },
+  {
+    "id": 163,
+    "file": "vendor/ui/frontend/src/components/header/BoardPicker.tsx",
+    "text": "Could not change board: {0}"
+  },
+  {
+    "id": 164,
+    "file": "vendor/ui/frontend/src/components/header/BoardPicker.tsx",
+    "text": "Pinned to {0}. This console only ever opens that board's ports; \"auto\" hands the choice back."
+  },
+  {
+    "id": 165,
+    "file": "vendor/ui/frontend/src/components/header/EStopButton.tsx",
+    "text": "E-STOP: {0}"
+  },
+  {
+    "id": 166,
+    "file": "vendor/ui/frontend/src/components/header/HardwareVersion.tsx",
+    "text": "Could not set the hardware version: {0}"
+  },
+  {
+    "id": 167,
+    "file": "vendor/ui/frontend/src/components/header/HardwareVersion.tsx",
+    "text": "the controller board reports {0}"
+  },
+  {
+    "id": 168,
+    "file": "vendor/ui/frontend/src/components/header/LinkControls.tsx",
+    "text": "Could not {0}: {1}"
+  },
+  {
+    "id": 169,
+    "file": "vendor/ui/frontend/src/components/header/LinkControls.tsx",
+    "text": "Could not {0}."
+  },
+  {
+    "id": 170,
+    "file": "vendor/ui/frontend/src/components/header/ModelPicker.tsx",
+    "text": "Could not change model: {0}"
+  },
+  {
+    "id": 171,
+    "file": "vendor/ui/frontend/src/components/header/ModelPicker.tsx",
+    "text": "Running {0}. Pinned — hardware detection will not change it."
+  },
+  {
+    "id": 172,
+    "file": "vendor/ui/frontend/src/components/header/ModelPicker.tsx",
+    "text": "Running {0}, re-read from the hardware on every detection pass."
+  },
+  {
+    "id": 173,
+    "file": "vendor/ui/frontend/src/components/header/ThemeToggle.tsx",
+    "text": "Switch to {0} theme"
+  },
+  {
+    "id": 174,
+    "file": "vendor/ui/frontend/src/components/header/WhatsNewButton.tsx",
+    "text": "What's new in UI {0}"
+  },
+  {
+    "id": 175,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "encoders {0}/{1} @ {2} Hz"
+  },
+  {
+    "id": 176,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "encoders 0/{0} — {1}"
+  },
+  {
+    "id": 177,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "motors {0} configured"
+  },
+  {
+    "id": 178,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "motors {0}/{1}"
+  },
+  {
+    "id": 179,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "{0} °C max ("
+  },
+  {
+    "id": 180,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "motor {0}"
+  },
+  {
+    "id": 181,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "· {0} warm"
+  },
+  {
+    "id": 182,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "tactile {0}/{1} @ {2} Hz"
+  },
+  {
+    "id": 183,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "tactile 0/{0} — {1}"
+  },
+  {
+    "id": 184,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "{0} link: port dead"
+  },
+  {
+    "id": 185,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "{0} link: down"
+  },
+  {
+    "id": 186,
+    "file": "vendor/ui/frontend/src/components/monitor/HealthSummary.tsx",
+    "text": "{0} link: {1} resyncs, {2} bad lrc"
+  },
+  {
+    "id": 187,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "reading clean right now — tracking returns after ~{0}s"
+  },
+  {
+    "id": 188,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "{0} joint sensor (slot {1})"
+  },
+  {
+    "id": 189,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "{0} tactile sensor"
+  },
+  {
+    "id": 190,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "{0} taxels reporting"
+  },
+  {
+    "id": 191,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "{0} link"
+  },
+  {
+    "id": 192,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "{0} framing resyncs, {1} checksum errors"
+  },
+  {
+    "id": 193,
+    "file": "vendor/ui/frontend/src/components/monitor/monitorShared.ts",
+    "text": "{0} °C — {1}% of the {2} °C rated max"
+  },
+  {
+    "id": 194,
+    "file": "vendor/ui/frontend/src/components/motors/BusBaudPanel.tsx",
+    "text": "Change ALL {0} motors on this bus to {1} baud?"
+  },
+  {
+    "id": 195,
+    "file": "vendor/ui/frontend/src/components/motors/BusBaudPanel.tsx",
+    "text": "all {0} motors now at {1}"
+  },
+  {
+    "id": 196,
+    "file": "vendor/ui/frontend/src/components/motors/BusBaudPanel.tsx",
+    "text": "{0} changed, {1} did not:"
+  },
+  {
+    "id": 197,
+    "file": "vendor/ui/frontend/src/components/motors/BusBaudPanel.tsx",
+    "text": "motors {0} are still at the old rate"
+  },
+  {
+    "id": 198,
+    "file": "vendor/ui/frontend/src/components/motors/BusBaudPanel.tsx",
+    "text": "change all {0}"
+  },
+  {
+    "id": 199,
+    "file": "vendor/ui/frontend/src/components/motors/DirectMotorPanel.tsx",
+    "text": "Latched hardware error 0x{0} — the motor refuses to energize until rebooted (power-cycle or reconnect). electrical_shock/input_voltage point at the motor's power wiring."
+  },
+  {
+    "id": 200,
+    "file": "vendor/ui/frontend/src/components/motors/DirectMotorPanel.tsx",
+    "text": "motor ID {0}"
+  },
+  {
+    "id": 201,
+    "file": "vendor/ui/frontend/src/components/motors/DirectMotorPanel.tsx",
+    "text": "Now turn it to the other end. {0}° travelled {1}."
+  },
+  {
+    "id": 202,
+    "file": "vendor/ui/frontend/src/components/motors/DirectMotorPanel.tsx",
+    "text": "{0} points recorded — cycles between them"
+  },
+  {
+    "id": 203,
+    "file": "vendor/ui/frontend/src/components/motors/DirectMotorPanel.tsx",
+    "text": "{0}° of {1}°"
+  },
+  {
+    "id": 204,
+    "file": "vendor/ui/frontend/src/components/motors/DirectMotorPanel.tsx",
+    "text": "{0}° raw"
+  },
+  {
+    "id": 205,
+    "file": "vendor/ui/frontend/src/components/motors/MotorChainPanel.tsx",
+    "text": "{0} is running — stop it first"
+  },
+  {
+    "id": 206,
+    "file": "vendor/ui/frontend/src/components/motors/MotorChainPanel.tsx",
+    "text": "· reset mode ({0} reset)"
+  },
+  {
+    "id": 207,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0}% of the rated max operating temperature"
+  },
+  {
+    "id": 208,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "set the ceiling to {0} mA"
+  },
+  {
+    "id": 209,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "diagnose motor {0}"
+  },
+  {
+    "id": 210,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0} bus errors, {1} overloads"
+  },
+  {
+    "id": 211,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "— last: {0}"
+  },
+  {
+    "id": 212,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "({0}s ago)"
+  },
+  {
+    "id": 213,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0}. {1} It has exceeded"
+  },
+  {
+    "id": 214,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "reboot threshold exceeded ({0}) — reboot it or raise the threshold"
+  },
+  {
+    "id": 215,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "— but stalled {0}× for"
+  },
+  {
+    "id": 216,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0}s total this session"
+  },
+  {
+    "id": 217,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0}° for"
+  },
+  {
+    "id": 218,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "ok ·{0}"
+  },
+  {
+    "id": 219,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0} logged"
+  },
+  {
+    "id": 220,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "left latched after {0} load reboots: it kept"
+  },
+  {
+    "id": 221,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "left latched after {0} thermal recoveries"
+  },
+  {
+    "id": 222,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0} load reboot(s)"
+  },
+  {
+    "id": 223,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "of {0} before it is left latched"
+  },
+  {
+    "id": 224,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0} thermal recovery(s)"
+  },
+  {
+    "id": 225,
+    "file": "vendor/ui/frontend/src/components/motors/MotorHealthPanel.tsx",
+    "text": "{0} fault(s) seen, including ones that did not stop the motor"
+  },
+  {
+    "id": 226,
+    "file": "vendor/ui/frontend/src/components/motors/MotorIssues.tsx",
+    "text": "{0} ERROR{1}"
+  },
+  {
+    "id": 227,
+    "file": "vendor/ui/frontend/src/components/motors/MotorIssues.tsx",
+    "text": "{0} WARNING{1}"
+  },
+  {
+    "id": 228,
+    "file": "vendor/ui/frontend/src/components/motors/MotorPanel.tsx",
+    "text": "meas {0}{1}°"
+  },
+  {
+    "id": 229,
+    "file": "vendor/ui/frontend/src/components/motors/MotorPanel.tsx",
+    "text": "trim {0}{1}°"
+  },
+  {
+    "id": 230,
+    "file": "vendor/ui/frontend/src/components/motors/MotorRegisterPanel.tsx",
+    "text": "{0} is now {1}"
+  },
+  {
+    "id": 231,
+    "file": "vendor/ui/frontend/src/components/motors/MotorRegisterPanel.tsx",
+    "text": "{0} read back as {1}, not {2}"
+  },
+  {
+    "id": 232,
+    "file": "vendor/ui/frontend/src/components/motors/MotorRegisterPanel.tsx",
+    "text": "ID {0}"
+  },
+  {
+    "id": 233,
+    "file": "vendor/ui/frontend/src/components/motors/MotorRegisterPanel.tsx",
+    "text": "{0} (unknown)"
+  },
+  {
+    "id": 234,
+    "file": "vendor/ui/frontend/src/components/motors/MotorRegisterPanel.tsx",
+    "text": "{0} (address {1})"
+  },
+  {
+    "id": 235,
+    "file": "vendor/ui/frontend/src/components/motors/RebootButton.tsx",
+    "text": "motor {0} did not answer after the reboot — check it before driving"
+  },
+  {
+    "id": 236,
+    "file": "vendor/ui/frontend/src/components/motors/RebootButton.tsx",
+    "text": "motor {0} re-latched immediately: {1} — the cause is still present"
+  },
+  {
+    "id": 237,
+    "file": "vendor/ui/frontend/src/components/motors/ServoTuningPanel.tsx",
+    "text": "{0} must be 0–{1}"
+  },
+  {
+    "id": 238,
+    "file": "vendor/ui/frontend/src/components/motors/ServoTuningPanel.tsx",
+    "text": "set {0} on all {1} motors"
+  },
+  {
+    "id": 239,
+    "file": "vendor/ui/frontend/src/components/motors/ServoTuningPanel.tsx",
+    "text": "write this to all {0} motors"
+  },
+  {
+    "id": 240,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "applied to all {0} loop joints: Kp={1}"
+  },
+  {
+    "id": 241,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "Ki={0} correction_max={1}°"
+  },
+  {
+    "id": 242,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "max_current={0}mA"
+  },
+  {
+    "id": 243,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "apply failed: {0}"
+  },
+  {
+    "id": 244,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "parse error on {0}: all fields must be numeric"
+  },
+  {
+    "id": 245,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "{0}: Kp={1} Ki={2}"
+  },
+  {
+    "id": 246,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "correction_max={0}°"
+  },
+  {
+    "id": 247,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "applied gains to {0} joints"
+  },
+  {
+    "id": 248,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "rebase failed: {0}"
+  },
+  {
+    "id": 249,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "{0} back on the config gains"
+  },
+  {
+    "id": 250,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "reset failed: {0}"
+  },
+  {
+    "id": 251,
+    "file": "vendor/ui/frontend/src/components/motors/TuningPanel.tsx",
+    "text": "· {0} changed from config: {1}"
+  },
+  {
+    "id": 252,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "{0} °C — {1}% of the {2}°C rating"
+  },
+  {
+    "id": 253,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "{0} recoveries — the system has stopped recovering it"
+  },
+  {
+    "id": 254,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "recovered {0} times this session"
+  },
+  {
+    "id": 255,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "{0} mA of the {1} mA ceiling"
+  },
+  {
+    "id": 256,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "{0} failed transaction(s), {1} overload reboot(s) this session"
+  },
+  {
+    "id": 257,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "off by {0}° for"
+  },
+  {
+    "id": 258,
+    "file": "vendor/ui/frontend/src/components/motors/motorIssueRules.ts",
+    "text": "({0} stall(s), {1}s total this session)"
+  },
+  {
+    "id": 259,
+    "file": "vendor/ui/frontend/src/components/poses/DemoList.tsx",
+    "text": "play {0}"
+  },
+  {
+    "id": 260,
+    "file": "vendor/ui/frontend/src/components/poses/PoseGrid.tsx",
+    "text": "Delete pose \"{0}\"?"
+  },
+  {
+    "id": 261,
+    "file": "vendor/ui/frontend/src/components/poses/PoseGrid.tsx",
+    "text": "apply {0}"
+  },
+  {
+    "id": 262,
+    "file": "vendor/ui/frontend/src/components/poses/PoseGrid.tsx",
+    "text": "delete {0}"
+  },
+  {
+    "id": 263,
+    "file": "vendor/ui/frontend/src/components/poses/TrajectoryPanel.tsx",
+    "text": "\"{0}\" holds raw motor positions and this hand is not"
+  },
+  {
+    "id": 264,
+    "file": "vendor/ui/frontend/src/components/poses/TrajectoryPanel.tsx",
+    "text": "Delete trajectory \"{0}\"?"
+  },
+  {
+    "id": 265,
+    "file": "vendor/ui/frontend/src/components/poses/TrajectoryPanel.tsx",
+    "text": "replay {0}"
+  },
+  {
+    "id": 266,
+    "file": "vendor/ui/frontend/src/components/poses/TrajectoryPanel.tsx",
+    "text": "translate {0} to raw motor positions (saved as {1}_motor)"
+  },
+  {
+    "id": 267,
+    "file": "vendor/ui/frontend/src/components/poses/TrajectoryPanel.tsx",
+    "text": "edit {0}'s steps in 3D"
+  },
+  {
+    "id": 268,
+    "file": "vendor/ui/frontend/src/components/poses/WaypointEditor.tsx",
+    "text": "save a copy as {0}"
+  },
+  {
+    "id": 269,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "{0}: no motor answered"
+  },
+  {
+    "id": 270,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "{0} open"
+  },
+  {
+    "id": 271,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "{0} (Tension step)"
+  },
+  {
+    "id": 272,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "{0} joints open"
+  },
+  {
+    "id": 273,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "Automatic {0}"
+  },
+  {
+    "id": 274,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "Manual {0}"
+  },
+  {
+    "id": 275,
+    "file": "vendor/ui/frontend/src/components/setup/CalibrateStep.tsx",
+    "text": "· vs {0}"
+  },
+  {
+    "id": 276,
+    "file": "vendor/ui/frontend/src/components/setup/FingertipNumbering.tsx",
+    "text": "{0}, fits {1}"
+  },
+  {
+    "id": 277,
+    "file": "vendor/ui/frontend/src/components/setup/FingertipNumbering.tsx",
+    "text": "Set {0} → {1}"
+  },
+  {
+    "id": 278,
+    "file": "vendor/ui/frontend/src/components/setup/FingertipNumbering.tsx",
+    "text": "module {0}"
+  },
+  {
+    "id": 279,
+    "file": "vendor/ui/frontend/src/components/setup/FingertipNumbering.tsx",
+    "text": "· fits {0}"
+  },
+  {
+    "id": 280,
+    "file": "vendor/ui/frontend/src/components/setup/FingertipNumbering.tsx",
+    "text": "{0} reports {1} (expects {2})"
+  },
+  {
+    "id": 281,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": ", {0} at {1} mA"
+  },
+  {
+    "id": 282,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "~{0} click{1}"
+  },
+  {
+    "id": 283,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "{0} slack"
+  },
+  {
+    "id": 284,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Expected travel per joint from baseline {0} ({1}, {2} joints)"
+  },
+  {
+    "id": 285,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Go to {0}"
+  },
+  {
+    "id": 286,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Pull {0}° more"
+  },
+  {
+    "id": 287,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Round {0}"
+  },
+  {
+    "id": 288,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Joints with more slack than their tolerance ({0}) are listed in red and orange."
+  },
+  {
+    "id": 289,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Joints under the tensioning target ({0}) still have slack."
+  },
+  {
+    "id": 290,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "{0} finger"
+  },
+  {
+    "id": 291,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "{0} APs / {1} MCPs / {2} PIPs"
+  },
+  {
+    "id": 292,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "Test {0} again: drop its pass and sweep it once more"
+  },
+  {
+    "id": 293,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "{0}° swept of {1}° · slack {2}"
+  },
+  {
+    "id": 294,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "(tolerance {0}°) · ends reached +{1} / −{2}"
+  },
+  {
+    "id": 295,
+    "file": "vendor/ui/frontend/src/components/setup/GuidedTensionDialog.tsx",
+    "text": "{0} · pass when the sweep falls short of the expected travel by at most this"
+  },
+  {
+    "id": 296,
+    "file": "vendor/ui/frontend/src/components/setup/HoldTensionDialog.tsx",
+    "text": "(the tendons seat), then slowly turns the finger motors {0}°"
+  },
+  {
+    "id": 297,
+    "file": "vendor/ui/frontend/src/components/setup/HoldTensionDialog.tsx",
+    "text": "Activating the current makes every finger motor slowly turn {0}°"
+  },
+  {
+    "id": 298,
+    "file": "vendor/ui/frontend/src/components/setup/HoldTensionDialog.tsx",
+    "text": ", turned {0}° counterclockwise"
+  },
+  {
+    "id": 299,
+    "file": "vendor/ui/frontend/src/components/setup/HoldTensionDialog.tsx",
+    "text": "The slack test lists {0}: turn those spools by that much first, stopping early if a tendon feels firm."
+  },
+  {
+    "id": 300,
+    "file": "vendor/ui/frontend/src/components/setup/HoldTensionDialog.tsx",
+    "text": "{0} ~{1} click{2}"
+  },
+  {
+    "id": 301,
+    "file": "vendor/ui/frontend/src/components/setup/HoldTensionDialog.tsx",
+    "text": "{0} — torque is off."
+  },
+  {
+    "id": 302,
+    "file": "vendor/ui/frontend/src/components/setup/ManualCalibrationDialog.tsx",
+    "text": "all finger {0}"
+  },
+  {
+    "id": 303,
+    "file": "vendor/ui/frontend/src/components/setup/ManualCalibrationDialog.tsx",
+    "text": "Torque is off. Move these {0} joints together onto their {1} end stops, like the highlighted joints on the model, and hold them there. Then press Enter once to record every motor position."
+  },
+  {
+    "id": 304,
+    "file": "vendor/ui/frontend/src/components/setup/ManualCalibrationDialog.tsx",
+    "text": "Torque is off. Move the joint by hand onto its {0} end stop, like the highlighted joint on the model, and hold it there. Then press Enter to record the motor position."
+  },
+  {
+    "id": 305,
+    "file": "vendor/ui/frontend/src/components/setup/RunInStep.tsx",
+    "text": "{0} min · ×{1}{2}"
+  },
+  {
+    "id": 306,
+    "file": "vendor/ui/frontend/src/components/setup/RunInStep.tsx",
+    "text": "· {0} mA"
+  },
+  {
+    "id": 307,
+    "file": "vendor/ui/frontend/src/components/setup/RunInStep.tsx",
+    "text": "Empty keeps the hand's {0} mA."
+  },
+  {
+    "id": 308,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "~{0} clicks"
+  },
+  {
+    "id": 309,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "Too much slack on {0} joint{1} — calibration blocked"
+  },
+  {
+    "id": 310,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "{0}: the spool turned more than half a turn before the tendons went taut."
+  },
+  {
+    "id": 311,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "Hold {0}"
+  },
+  {
+    "id": 312,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "Testing {0}{1}"
+  },
+  {
+    "id": 313,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "· winding {0}"
+  },
+  {
+    "id": 314,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "{0}° per click, rounded down, at most {1}"
+  },
+  {
+    "id": 315,
+    "file": "vendor/ui/frontend/src/components/setup/SlackTestDialog.tsx",
+    "text": "at {0}° each"
+  },
+  {
+    "id": 316,
+    "file": "vendor/ui/frontend/src/components/setup/SweepCurves.tsx",
+    "text": "{0} current along the travel"
+  },
+  {
+    "id": 317,
+    "file": "vendor/ui/frontend/src/components/setup/TensionStep.tsx",
+    "text": "Last tensioned {0} ({1})"
+  },
+  {
+    "id": 318,
+    "file": "vendor/ui/frontend/src/components/setup/TensionStep.tsx",
+    "text": "guided, {0} round{1}"
+  },
+  {
+    "id": 319,
+    "file": "vendor/ui/frontend/src/components/setup/TensionStep.tsx",
+    "text": "Slack test first, then simple tensioning: the motors hold, you ratchet every top spool until it clicks. A {0} hand has no guided tensioning."
+  },
+  {
+    "id": 320,
+    "file": "vendor/ui/frontend/src/components/setup/TensionStep.tsx",
+    "text": "passed {0} · most slack {1}°{2}"
+  },
+  {
+    "id": 321,
+    "file": "vendor/ui/frontend/src/components/setup/TensionStep.tsx",
+    "text": "last round: {0} of {1} joints within tolerance · {2} round{3} so far"
+  },
+  {
+    "id": 322,
+    "file": "vendor/ui/frontend/src/components/setup/TensionStep.tsx",
+    "text": "{0} round{1}"
+  },
+  {
+    "id": 323,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "{0} mA"
+  },
+  {
+    "id": 324,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "~{0} clk"
+  },
+  {
+    "id": 325,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "{0} click{1} on {2} spool{3} still to ratchet"
+  },
+  {
+    "id": 326,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "{0} tendon{1} a little low · under one click, leave them"
+  },
+  {
+    "id": 327,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "Nothing to tension · {0}"
+  },
+  {
+    "id": 328,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "Every tendon well tensioned{0}"
+  },
+  {
+    "id": 329,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "· {0} tighter (grey)"
+  },
+  {
+    "id": 330,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "· pass {0}"
+  },
+  {
+    "id": 331,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "{0} ({1}° off)"
+  },
+  {
+    "id": 332,
+    "file": "vendor/ui/frontend/src/components/setup/TensionSweepDialog.tsx",
+    "text": "{0} curves"
+  },
+  {
+    "id": 333,
+    "file": "vendor/ui/frontend/src/components/setup/TowerFaces.tsx",
+    "text": "44px 110px {0}"
+  },
+  {
+    "id": 334,
+    "file": "vendor/ui/frontend/src/components/setup/TowerFaces.tsx",
+    "text": "show {0}"
+  },
+  {
+    "id": 335,
+    "file": "vendor/ui/frontend/src/components/setup/TowerPreview.tsx",
+    "text": "{0} of the tower"
+  },
+  {
+    "id": 336,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "GT_{0}"
+  },
+  {
+    "id": 337,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "{0} of"
+  },
+  {
+    "id": 338,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "Promote this snapshot to {0} and score tensioning against it"
+  },
+  {
+    "id": 339,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "Promote to {0}"
+  },
+  {
+    "id": 340,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "· manual {0}"
+  },
+  {
+    "id": 341,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "· auto {0}"
+  },
+  {
+    "id": 342,
+    "file": "vendor/ui/frontend/src/components/setup/TravelBaselines.tsx",
+    "text": "· automatic {0}"
+  },
+  {
+    "id": 343,
+    "file": "vendor/ui/frontend/src/components/setup/probeStart.ts",
+    "text": "E-STOP pressed: {0} was not started"
+  },
+  {
+    "id": 344,
+    "file": "vendor/ui/frontend/src/components/setup/stagePoses.ts",
+    "text": "{0}_abd"
+  },
+  {
+    "id": 345,
+    "file": "vendor/ui/frontend/src/components/setup/stagePoses.ts",
+    "text": "{0}_fingertip"
+  },
+  {
+    "id": 346,
+    "file": "vendor/ui/frontend/src/components/setup/workflow.ts",
+    "text": "Passed: On to tensioning opens the ratchet step with the clicks shown. {0}"
+  },
+  {
+    "id": 347,
+    "file": "vendor/ui/frontend/src/components/setup/workflow.ts",
+    "text": "Passed: On to tensioning holds the motors for simple tensioning, with the clicks shown listed. {0}"
+  },
+  {
+    "id": 348,
+    "file": "vendor/ui/frontend/src/components/teleop/SessionCard.tsx",
+    "text": "{0} ms"
+  },
+  {
+    "id": 349,
+    "file": "vendor/ui/frontend/src/components/teleop/SessionCard.tsx",
+    "text": "{0} Hz"
+  },
+  {
+    "id": 350,
+    "file": "vendor/ui/frontend/src/components/teleop/SourceCard.tsx",
+    "text": "camera {0}"
+  },
+  {
+    "id": 351,
+    "file": "vendor/ui/frontend/src/components/three/HandScene.tsx",
+    "text": "3D model load failed: {0}"
+  },
+  {
+    "id": 352,
+    "file": "vendor/ui/frontend/src/components/three/SceneControls.tsx",
+    "text": "auto ({0})"
+  },
+  {
+    "id": 353,
+    "file": "vendor/ui/frontend/src/components/three/SceneControls.tsx",
+    "text": "stop {0}"
+  },
+  {
+    "id": 354,
+    "file": "vendor/ui/frontend/src/components/transport/PowerFaultBar.tsx",
+    "text": "motor {0}{1} — {2}"
+  },
+  {
+    "id": 355,
+    "file": "vendor/ui/frontend/src/components/transport/PowerFaultBar.tsx",
+    "text": "{0}. Turn the hand off. This is a supply or wiring fault: it is"
+  },
+  {
+    "id": 356,
+    "file": "vendor/ui/frontend/src/components/transport/TeleopBar.tsx",
+    "text": "teleop failed: {0}"
+  },
+  {
+    "id": 357,
+    "file": "vendor/ui/frontend/src/components/transport/TransportBar.tsx",
+    "text": "{0} failed: {1}"
+  },
+  {
+    "id": 358,
+    "file": "vendor/ui/frontend/src/components/transport/TransportBar.tsx",
+    "text": "@ {0}Hz"
+  },
+  {
+    "id": 359,
+    "file": "vendor/ui/frontend/src/components/views/DashboardView.tsx",
+    "text": "{0} declared but not connected"
+  },
+  {
+    "id": 360,
+    "file": "vendor/ui/frontend/src/components/views/MotorsView.tsx",
+    "text": "joints {0}Hz"
+  },
+  {
+    "id": 361,
+    "file": "vendor/ui/frontend/src/components/views/MotorsView.tsx",
+    "text": "taxels {0}Hz"
+  },
+  {
+    "id": 362,
+    "file": "vendor/ui/frontend/src/state/operationStore.ts",
+    "text": "{0} → error: {1}"
+  },
+  {
+    "id": 363,
+    "file": "vendor/ui/frontend/src/state/operationStore.ts",
+    "text": "{0} → done"
+  },
+  {
+    "id": 364,
+    "file": "vendor/ui/frontend/src/state/operationStore.ts",
+    "text": "control is owned by {0}"
+  },
+  {
+    "id": 365,
+    "file": "vendor/ui/frontend/src/state/teleopStore.ts",
+    "text": "auto-engage failed: {0} — use ⚡ Engage manually"
+  },
+  {
+    "id": 366,
+    "file": "vendor/ui/frontend/src/state/teleopStore.ts",
+    "text": "teleop → error: {0}"
+  },
+  {
+    "id": 367,
+    "file": "vendor/ui/frontend/src/state/teleopStore.ts",
+    "text": "teleop → {0}{1}"
+  }
+]
